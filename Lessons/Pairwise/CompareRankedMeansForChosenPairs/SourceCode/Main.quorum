@@ -1,0 +1,14 @@
+use Libraries.Compute.Statistics.DataFrame
+use Libraries.Compute.Statistics.Decisions.ModelDesign
+use Libraries.Compute.Statistics.Decisions.PreparedTest
+use Libraries.Compute.Statistics.Decisions.Results.TestResult
+
+DataFrame frame
+frame:Load("SatisfactionRatings.csv")
+ModelDesign design
+design:AddCategoricalInput("clinic")
+design:AddRankedOutput("rating")
+PreparedTest test = design:GetPairwiseTest(frame)
+test:CorrectForChosenPairs(true)
+TestResult result = test:Run()
+output result:GetFormalSummary()

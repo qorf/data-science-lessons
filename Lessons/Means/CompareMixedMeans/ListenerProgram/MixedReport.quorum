@@ -1,0 +1,22 @@
+use Libraries.Compute.Statistics.Decisions.TestResultListener
+use Libraries.Compute.Statistics.Decisions.Results.Means.CompareMixedMeansResult
+use Libraries.Compute.Statistics.Decisions.Results.Pairwise.CompareMeansPairwiseResult
+use Libraries.Compute.Statistics.Decisions.Results.Parts.EffectTest
+use Libraries.Compute.Statistics.Decisions.Results.Parts.PairwiseComparison
+
+class MixedReport is TestResultListener
+    action VisitCompareMixedMeans(CompareMixedMeansResult result)
+        Report(result:GetRow("session"))
+        Report(result:GetRow("group:session"))
+    end
+
+    action Report(EffectTest row)
+        output row:GetName() + ": Mauchly's W = " + row:GetMauchlyW() + ", p = " + row:GetSphericityProbability()
+        output "    p = " + row:GetProbability() + ", Greenhouse-Geisser p = " + row:GetGreenhouseGeisserProbability()
+    end
+
+    action VisitCompareMeansPairwise(CompareMeansPairwiseResult result)
+        PairwiseComparison last = result:GetPair("Coached.Session3", "SelfTaught.Session3")
+        output "Session 3: difference = " + last:GetDifference() + ", adjusted p = " + last:GetAdjustedProbability()
+    end
+end

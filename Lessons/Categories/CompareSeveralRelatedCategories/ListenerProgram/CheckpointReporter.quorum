@@ -1,0 +1,21 @@
+use Libraries.Compute.Statistics.Decisions.TestResultListener
+use Libraries.Compute.Statistics.Decisions.Results.Categories.CompareSeveralRelatedCategoriesResult
+use Libraries.Compute.Statistics.Decisions.Results.Pairwise.CompareRelatedCategoriesPairwiseResult
+use Libraries.Compute.Statistics.Decisions.Results.Parts.PairwiseComparison
+use Libraries.Containers.Array
+
+class CheckpointReporter is TestResultListener
+    action VisitCompareSeveralRelatedCategories(CompareSeveralRelatedCategoriesResult result)
+        output "Q = " + result:GetStatistic() + " with " + result:GetDegreesOfFreedom() + " degrees of freedom"
+    end
+
+    action VisitCompareRelatedCategoriesPairwise(CompareRelatedCategoriesPairwiseResult result)
+        Array<PairwiseComparison> pairs = result:GetPairs()
+        integer i = 0
+        repeat while i < pairs:GetSize()
+            PairwiseComparison pair = pairs:Get(i)
+            output pair:GetFirst() + " and " + pair:GetSecond() + ": chi-squared = " + pair:GetStatistic()
+            i = i + 1
+        end
+    end
+end

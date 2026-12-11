@@ -1,0 +1,17 @@
+use Libraries.Compute.Statistics.DataFrame
+use Libraries.Compute.Statistics.Decisions.ModelDesign
+use Libraries.Compute.Statistics.Decisions.Results.TestResult
+
+class Main
+    action Main
+        DataFrame frame
+        frame:Load("RecallOverWeeks.csv")
+        ModelDesign design
+        design:SetSubjectIdentifier("person")
+        design:AddRepeatedInput("week")
+        design:AddNumericalOutput("recall")
+        TestResult result = design:Run(frame)
+        SphericityReport report
+        result:VisitSequence(report)
+    end
+end

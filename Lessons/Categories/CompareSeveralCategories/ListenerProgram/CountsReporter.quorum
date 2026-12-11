@@ -1,0 +1,21 @@
+use Libraries.Compute.Statistics.Decisions.TestResultListener
+use Libraries.Compute.Statistics.Decisions.Results.Categories.CompareSeveralCategoriesResult
+use Libraries.Compute.Statistics.Decisions.Results.Pairwise.CompareCategoriesPairwiseResult
+use Libraries.Compute.Statistics.Decisions.Results.Parts.PairwiseComparison
+use Libraries.Containers.Array
+
+class CountsReporter is TestResultListener
+    action VisitCompareSeveralCategories(CompareSeveralCategoriesResult result)
+        output "Chi-squared: " + result:GetChiSquared() + ", Cramér's V: " + result:GetCramersV()
+    end
+
+    action VisitCompareCategoriesPairwise(CompareCategoriesPairwiseResult result)
+        Array<PairwiseComparison> pairs = result:GetPairs()
+        integer i = 0
+        repeat while i < pairs:GetSize()
+            PairwiseComparison pair = pairs:Get(i)
+            output pair:GetFirst() + " and " + pair:GetSecond() + ": adjusted p = " + pair:GetAdjustedProbability()
+            i = i + 1
+        end
+    end
+end

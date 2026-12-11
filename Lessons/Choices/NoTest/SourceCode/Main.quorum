@@ -1,0 +1,15 @@
+use Libraries.Compute.Statistics.DataFrame
+use Libraries.Compute.Statistics.Decisions.ModelDesign
+use Libraries.Compute.Statistics.Decisions.Results.TestResult
+use Libraries.Compute.Statistics.Decisions.Results.NoTestResult
+
+DataFrame frame
+frame:Load("PretestPosttest.csv")
+ModelDesign design
+design:AddCategoricalInput("program")
+design:AddNumericalInput("pretest")
+design:AddNumericalOutput("posttest")
+TestResult result = design:Run(frame)
+output result:GetFormalSummary()
+NoTestResult none = cast(NoTestResult, result)
+output none:GetReason()

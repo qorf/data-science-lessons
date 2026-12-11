@@ -1,0 +1,30 @@
+use Libraries.Containers.Array
+use Libraries.Compute.Statistics.Decisions.TestResultListener
+use Libraries.Compute.Statistics.Decisions.Results.Components.CheckReducibilityResult
+use Libraries.Compute.Statistics.Decisions.Results.Components.CheckReducibilityStrengthResult
+use Libraries.Compute.Statistics.Decisions.Results.Components.PrincipalComponentAnalysisResult
+use Libraries.Compute.Statistics.Decisions.Results.Components.RotateComponentsResult
+
+class ComponentReport is TestResultListener
+    action VisitCheckReducibility(CheckReducibilityResult result)
+        output "Bartlett's test: chi-squared = " + result:GetStatistic() + ", p = " + result:GetModelSignificance()
+    end
+
+    action VisitCheckReducibilityStrength(CheckReducibilityStrengthResult result)
+        output "KMO = " + result:GetOverallMeasure()
+    end
+
+    action VisitPrincipalComponentAnalysis(PrincipalComponentAnalysisResult result)
+        Array<number> eigenvalues = result:GetEigenvalues()
+        Array<number> proportions = result:GetProportions()
+        integer i = 0
+        repeat while i < eigenvalues:GetSize()
+            output "Component " + (i + 1) + ": eigenvalue " + eigenvalues:Get(i) + ", share " + proportions:Get(i)
+            i = i + 1
+        end
+    end
+
+    action VisitRotateComponents(RotateComponentsResult result)
+        output "Rotation: " + result:GetRotation()
+    end
+end

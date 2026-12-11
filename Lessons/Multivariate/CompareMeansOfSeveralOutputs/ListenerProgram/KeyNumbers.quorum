@@ -1,0 +1,18 @@
+use Libraries.Compute.Statistics.Decisions.TestResultListener
+use Libraries.Compute.Statistics.Decisions.Results.Checks.CompareSeveralCovariancesResult
+use Libraries.Compute.Statistics.Decisions.Results.Multivariate.CompareMeansOfSeveralOutputsResult
+use Libraries.Compute.Statistics.Decisions.Results.Parts.MultivariateEffectTest
+use Libraries.Compute.Statistics.Decisions.Results.Parts.MultivariateStatistic
+
+class KeyNumbers is TestResultListener
+    action VisitCompareSeveralCovariances(CompareSeveralCovariancesResult result)
+        output "Box's M = " + result:GetM() + ", p = " + result:GetModelSignificance()
+    end
+
+    action VisitCompareMeansOfSeveralOutputs(CompareMeansOfSeveralOutputsResult result)
+        MultivariateEffectTest row = result:GetRow("program")
+        MultivariateStatistic names
+        MultivariateStatistic pillai = row:GetStatistic(names:PILLAI)
+        output "Pillai's trace = " + pillai:GetValue() + ", F = " + pillai:GetF() + ", p = " + pillai:GetProbability()
+    end
+end

@@ -1,0 +1,22 @@
+use Libraries.Compute.Statistics.Decisions.TestResultListener
+use Libraries.Compute.Statistics.Decisions.Results.Ranks.CompareSeveralRankedMeansResult
+use Libraries.Compute.Statistics.Decisions.Results.Pairwise.CompareRankedMeansPairwiseResult
+use Libraries.Compute.Statistics.Decisions.Results.Parts.PairwiseComparison
+use Libraries.Containers.Array
+
+class RankReport is TestResultListener
+    action VisitCompareSeveralRankedMeans(CompareSeveralRankedMeansResult result)
+        output "H = " + result:GetStatistic() + ", p = " + result:GetModelSignificance()
+        output "epsilon squared = " + result:GetEpsilonSquared()
+    end
+
+    action VisitCompareRankedMeansPairwise(CompareRankedMeansPairwiseResult result)
+        Array<PairwiseComparison> pairs = result:GetPairs()
+        integer i = 0
+        repeat while i < pairs:GetSize()
+            PairwiseComparison pair = pairs:Get(i)
+            output pair:GetFirst() + " and " + pair:GetSecond() + ": adjusted p = " + pair:GetAdjustedProbability()
+            i = i + 1
+        end
+    end
+end

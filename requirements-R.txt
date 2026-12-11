@@ -1,0 +1,4 @@
+# R packages for the lessons' .R scripts, one per line; setup.sh and setup.bat install these
+car
+emmeans
+lme4

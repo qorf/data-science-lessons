@@ -1,0 +1,5 @@
+# Python packages for the lessons' .py scripts; setup.sh and setup.bat install these into .venv
+numpy
+scipy
+statsmodels
+pandas

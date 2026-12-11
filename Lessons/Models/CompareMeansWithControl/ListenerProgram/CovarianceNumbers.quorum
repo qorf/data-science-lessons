@@ -1,0 +1,18 @@
+use Libraries.Compute.Statistics.Decisions.TestResultListener
+use Libraries.Compute.Statistics.Decisions.Results.Checks.CheckEqualSlopesResult
+use Libraries.Compute.Statistics.Decisions.Results.Models.CompareMeansWithControlResult
+use Libraries.Compute.Statistics.Decisions.Results.Parts.EffectTest
+use Libraries.Compute.Statistics.Decisions.Results.Parts.AdjustedMean
+
+class CovarianceNumbers is TestResultListener
+    action VisitCheckEqualSlopes(CheckEqualSlopesResult result)
+        output "Slopes check: F = " + result:GetStatistic() + ", p = " + result:GetModelSignificance()
+    end
+
+    action VisitCompareMeansWithControl(CompareMeansWithControlResult result)
+        EffectTest programRow = result:GetRow("program")
+        output "program: F = " + programRow:GetF() + ", partial eta squared = " + programRow:GetPartialEtaSquared()
+        AdjustedMean mentoring = result:GetAdjustedMean("program", "Mentoring")
+        output "Mentoring, adjusted: " + mentoring:GetMean()
+    end
+end

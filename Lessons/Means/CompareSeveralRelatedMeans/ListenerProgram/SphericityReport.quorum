@@ -1,0 +1,25 @@
+use Libraries.Compute.Statistics.Decisions.TestResultListener
+use Libraries.Compute.Statistics.Decisions.Results.Means.CompareSeveralRelatedMeansResult
+use Libraries.Compute.Statistics.Decisions.Results.Pairwise.CompareMeansPairwiseResult
+use Libraries.Compute.Statistics.Decisions.Results.Parts.EffectTest
+use Libraries.Compute.Statistics.Decisions.Results.Parts.PairwiseComparison
+use Libraries.Containers.Array
+
+class SphericityReport is TestResultListener
+    action VisitCompareSeveralRelatedMeans(CompareSeveralRelatedMeansResult result)
+        EffectTest row = result:GetRow("week")
+        output "Mauchly's W = " + row:GetMauchlyW() + ", p = " + row:GetSphericityProbability()
+        output "Greenhouse-Geisser epsilon = " + row:GetGreenhouseGeisser()
+        output "p uncorrected = " + row:GetProbability() + ", corrected = " + row:GetGreenhouseGeisserProbability()
+    end
+
+    action VisitCompareMeansPairwise(CompareMeansPairwiseResult result)
+        Array<PairwiseComparison> pairs = result:GetPairs()
+        integer i = 0
+        repeat while i < pairs:GetSize()
+            PairwiseComparison pair = pairs:Get(i)
+            output pair:GetFirst() + " and " + pair:GetSecond() + ": adjusted p = " + pair:GetAdjustedProbability()
+            i = i + 1
+        end
+    end
+end

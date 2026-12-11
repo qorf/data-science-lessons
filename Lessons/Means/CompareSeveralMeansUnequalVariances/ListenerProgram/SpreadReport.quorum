@@ -1,0 +1,26 @@
+use Libraries.Compute.Statistics.Decisions.TestResultListener
+use Libraries.Compute.Statistics.Decisions.Results.Checks.CompareSeveralVariancesResult
+use Libraries.Compute.Statistics.Decisions.Results.Means.CompareSeveralMeansUnequalVariancesResult
+use Libraries.Compute.Statistics.Decisions.Results.Pairwise.CompareMeansPairwiseUnequalVariancesResult
+use Libraries.Compute.Statistics.Decisions.Results.Parts.PairwiseComparison
+use Libraries.Containers.Array
+
+class SpreadReport is TestResultListener
+    action VisitCompareSeveralVariances(CompareSeveralVariancesResult result)
+        output "Brown-Forsythe p = " + result:GetModelSignificance()
+    end
+
+    action VisitCompareSeveralMeansUnequalVariances(CompareSeveralMeansUnequalVariancesResult result)
+        output "Welch's F = " + result:GetStatistic() + ", p = " + result:GetModelSignificance()
+    end
+
+    action VisitCompareMeansPairwiseUnequalVariances(CompareMeansPairwiseUnequalVariancesResult result)
+        Array<PairwiseComparison> pairs = result:GetPairs()
+        integer i = 0
+        repeat while i < pairs:GetSize()
+            PairwiseComparison pair = pairs:Get(i)
+            output pair:GetFirst() + " and " + pair:GetSecond() + ": adjusted p = " + pair:GetAdjustedProbability()
+            i = i + 1
+        end
+    end
+end

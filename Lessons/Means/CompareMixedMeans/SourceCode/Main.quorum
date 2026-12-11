@@ -1,0 +1,13 @@
+use Libraries.Compute.Statistics.DataFrame
+use Libraries.Compute.Statistics.Decisions.ModelDesign
+use Libraries.Compute.Statistics.Decisions.Results.TestResult
+
+DataFrame frame
+frame:Load("PracticeByGroup.csv")
+ModelDesign design
+design:SetSubjectIdentifier("person")
+design:AddCategoricalInput("group")
+design:AddRepeatedInput("session")
+design:AddNumericalOutput("score")
+TestResult result = design:Run(frame)
+output result:GetFormalSummary()

@@ -1,0 +1,16 @@
+use Libraries.Compute.Statistics.DataFrame
+use Libraries.Compute.Statistics.Decisions.ModelDesign
+use Libraries.Compute.Statistics.Decisions.Results.TestResult
+
+class Main
+    action Main
+        DataFrame frame
+        frame:Load("CourseChoices.csv")
+        ModelDesign design
+        design:AddCategoricalInput("year")
+        design:AddCategoricalOutput("major")
+        TestResult result = design:Run(frame)
+        CountsReporter reporter
+        result:VisitSequence(reporter)
+    end
+end

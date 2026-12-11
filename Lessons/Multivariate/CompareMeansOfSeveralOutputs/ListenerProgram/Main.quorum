@@ -1,0 +1,18 @@
+use Libraries.Compute.Statistics.DataFrame
+use Libraries.Compute.Statistics.Decisions.ModelDesign
+use Libraries.Compute.Statistics.Decisions.Results.TestResult
+
+class Main
+    action Main
+        DataFrame frame
+        frame:Load("ThreeOutcomes.csv")
+        ModelDesign design
+        design:AddCategoricalInput("program")
+        design:AddNumericalOutput("reading")
+        design:AddNumericalOutput("writing")
+        design:AddNumericalOutput("speaking")
+        TestResult result = design:Run(frame)
+        KeyNumbers numbers
+        result:VisitSequence(numbers)
+    end
+end

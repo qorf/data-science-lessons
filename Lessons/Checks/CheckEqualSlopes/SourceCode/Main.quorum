@@ -1,0 +1,14 @@
+use Libraries.Compute.Statistics.DataFrame
+use Libraries.Compute.Statistics.Decisions.ModelDesign
+use Libraries.Compute.Statistics.Decisions.PreparedTest
+use Libraries.Compute.Statistics.Decisions.Results.TestResult
+
+DataFrame frame
+frame:Load("PretestPosttest.csv")
+ModelDesign design
+design:AddCategoricalInput("program")
+design:AddNumericalControl("pretest")
+design:AddNumericalOutput("posttest")
+PreparedTest test = design:GetSlopesCheck(frame)
+TestResult result = test:Run()
+output result:GetFormalSummary()
