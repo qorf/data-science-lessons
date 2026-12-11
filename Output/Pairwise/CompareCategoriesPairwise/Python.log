@@ -1,0 +1,10 @@
+Data: N = 100
+             Biology     Business    Education  Engineering
+First             22            8            5            2
+Second            12            9            7            5
+Third              4            7            8           11
+
+Pairwise chi-squared tests of independence (no continuity correction), Bonferroni correction
+  First and Second: chi-squared(3) = 4.40, p = 0.663   (chi-squared = 4.404859404859405, p = 0.6628056907364575, unadjusted p = 0.2209352302454858; smallest expected count 3.30)
+  First and Third: chi-squared(3) = 18.93, p < .001   (chi-squared = 18.92653268653269, p = 0.0008493899402866891, unadjusted p = 0.00028312998009556305; smallest expected count 5.82)
+  Second and Third: chi-squared(3) = 6.44, p = 0.276   (chi-squared = 6.438409090909091, p = 0.2763702065713272, unadjusted p = 0.0921234021904424; smallest expected count 7.14)

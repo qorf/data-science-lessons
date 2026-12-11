@@ -1,0 +1,37 @@
+Data: N = 100 rows, 25 people
+  Week1: median = 31.50
+  Week2: median = 29.60
+  Week3: median = 27.60
+  Week4: median = 24.60
+
+Pairwise Wilcoxon signed-rank tests (normal approximation, continuity correction), Bonferroni correction
+  Week1 and Week2: z = 3.06, p = .013, r = .62   (n = 24)
+    z = 3.0582352791384673
+    p (unadjusted) = 0.002226446943697543   scipy wilcoxon: 0.002226446943697543
+    p (Bonferroni) = 0.013358681662185257
+    r = 0.6242596622722771
+  Week1 and Week3: z = 3.90, p < .001, r = .78   (n = 25)
+    z = 3.902738562548484
+    p (unadjusted) = 9.511041834483457e-05   scipy wilcoxon: 9.511041834483457e-05
+    p (Bonferroni) = 0.0005706625100690074
+    r = 0.7805477125096968
+  Week1 and Week4: z = 4.20, p < .001, r = .84   (n = 25)
+    z = 4.197668178571051
+    p (unadjusted) = 2.6967737688340515e-05   scipy wilcoxon: 2.6967737688340607e-05
+    p (Bonferroni) = 0.0001618064261300431
+    r = 0.8395336357142101
+  Week2 and Week3: z = 3.56, p = .002, r = .73   (n = 24)
+    z = 3.5578690269691715
+    p (unadjusted) = 0.0003738756412888226   scipy wilcoxon: 0.0003738756412888226
+    p (Bonferroni) = 0.0022432538477329357
+    r = 0.726246973977246
+  Week2 and Week4: z = 4.09, p < .001, r = .82   (n = 25)
+    z = 4.090220759973108
+    p (unadjusted) = 4.309627925283577e-05   scipy wilcoxon: 4.309627925283553e-05
+    p (Bonferroni) = 0.00025857767551701463
+    r = 0.8180441519946215
+  Week3 and Week4: z = 3.99, p < .001, r = .81   (n = 24)
+    z = 3.9861210535150815
+    p (unadjusted) = 6.716225565932515e-05   scipy wilcoxon: 6.716225565932515e-05
+    p (Bonferroni) = 0.0004029735339559509
+    r = 0.8136635528397724

@@ -1,0 +1,11 @@
+Data: N = 30 subjects
+  After: Mdn = 22.80, IQR = 10.18, n = 30   (Mdn = 22.800000000000001, IQR = 10.175000000000001)
+  Before: Mdn = 24.10, IQR = 7.00, n = 30   (Mdn = 24.100000000000001, IQR = 7.0000000000000036)
+
+Paired Wilcoxon signed-rank test (After minus Before)
+  z = 3.13, p = 0.002, r = 0.57; 0 zero differences left out, n = 30
+  positive rank sum = 80 , negative rank sum = 385 
+  z = 3.1266356062397769 
+  p = 0.0017681893775650312 
+  r = 0.57084295021212206 
+  p from wilcox.test(paired = TRUE, exact = FALSE, correct = TRUE), for comparison = 0.0017681893775650312 

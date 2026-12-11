@@ -1,0 +1,19 @@
+Data: N = 25 subjects
+  Week1: Mdn = 31.50, IQR = 5.80, n = 25   (Mdn = 31.5, IQR = 5.8000000000000007)
+  Week2: Mdn = 29.60, IQR = 6.00, n = 25   (Mdn = 29.600000000000001, IQR = 6)
+  Week3: Mdn = 27.60, IQR = 5.90, n = 25   (Mdn = 27.600000000000001, IQR = 5.8999999999999986)
+  Week4: Mdn = 24.60, IQR = 9.00, n = 25   (Mdn = 24.600000000000001, IQR = 9)
+
+Friedman test
+  chi-squared(3) = 35.82, p < .001, W = 0.48
+  chi-squared = 35.817813765182187 
+  p = 8.1828386999760102e-08 
+  Kendall's W = 0.47757085020242918 
+
+Nemenyi's test for related samples
+  Week1 and Week2: difference = 0.50, p = 0.519   (difference = 0.5, p = 0.51869376767879416)
+  Week1 and Week3: difference = 1.34, p = 0.001   (difference = 1.3399999999999999, p = 0.0013866781393282457)
+  Week1 and Week4: difference = 2.00, p < .001   (difference = 2, p = 2.5863114294644163e-07)
+  Week2 and Week3: difference = 0.84, p = 0.098   (difference = 0.83999999999999986, p = 0.097893398054335612)
+  Week2 and Week4: difference = 1.50, p < .001   (difference = 1.5, p = 0.00023347015167096696)
+  Week3 and Week4: difference = 0.66, p = 0.270   (difference = 0.66000000000000014, p = 0.26970390652480236)

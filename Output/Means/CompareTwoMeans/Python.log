@@ -1,0 +1,19 @@
+Data: N = 60
+  Tutored: M = 79.02, SD = 6.95, n = 30
+  Untutored: M = 71.62, SD = 7.80, n = 30
+
+Shapiro-Wilk test of normality, each group
+  Tutored: W = 0.96, p = 0.232   (W = 0.9551842337759172, p = 0.23222239831913472)
+  Untutored: W = 0.99, p = 0.998   (W = 0.99209971989546, p = 0.9978637213666647)
+
+Brown-Forsythe test of equal variances (Levene's test, median center)
+  F(1, 58) = 0.05, p = 0.816   (F = 0.05460866535951054, p = 0.8160524080475435)
+
+Welch's t-test (Tutored minus Untutored)
+  t(57.24) = 3.88, p = 0.000269, mean difference = 7.41, 95% CI [3.59, 11.22], d = 1.00
+  t = 3.884224457513039
+  df = 57.237055436342516
+  p = 0.0002686986631875621
+  mean difference = 7.4066666666666805
+  95% CI = 3.5885909680418506 to 11.22474236529151
+  d = 1.002902442458636

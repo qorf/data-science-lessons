@@ -1,0 +1,18 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+We conducted a Welch's analysis of variance (ANOVA) using the Quorum programming language (N = 77). Our model had one numerical output (score) and one categorical input (section). Because section had more than two groups and equal variances were not assumed (AssumeEqualVariances(false)), the means were compared with Welch's ANOVA. No data were missing. Before the test, score had M = 64.79 (SD = 18.75, n = 40) for Large; M = 73.68 (SD = 9.92, n = 25) for Medium; and M = 75.33 (SD = 5.68, n = 12) for Small. Shapiro-Wilk tests of normality gave W = .95, p = .072, for Large; W = .98, p = .891, for Medium; and W = .80, p = .009, for Small. The distribution differed significantly from normal for Small. The Brown-Forsythe test found that the variances differed significantly across the groups, F(2, 74) = 7.77, p < .001.
+
+The mean of score differed significantly across the groups, F(2, 45.36) = 4.82, p = .013, ω² = .09.
+
+Pairwise comparisons with the Games-Howell test showed that Small and Medium did not differ significantly (difference = 1.65, t(33.70) = 0.64, p = .799); Small and Large differed significantly (difference = 10.53, t(49.94) = 3.11, p = .009); and Medium and Large differed significantly (difference = 8.88, t(61.66) = 2.49, p = .040).
+
+
+===== Quorum: the listener program =====
+Quorum 14.51
+Build Successful
+Brown-Forsythe p = 8.617047955081201E-4
+Welch's F = 4.819351933788321, p = 0.012651840463353438
+Small and Medium: adjusted p = 0.798792186425751
+Small and Large: adjusted p = 0.008540338084701449
+Medium and Large: adjusted p = 0.04043036865306304

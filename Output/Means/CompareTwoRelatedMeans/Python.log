@@ -1,0 +1,20 @@
+Data: N = 30 subjects
+  After: M = 22.52, SD = 8.02, n = 30
+  Before: M = 25.08, SD = 5.53, n = 30
+
+Shapiro-Wilk test of normality, each time
+  After: W = 0.96, p = 0.392   (W = 0.9640977718339443, p = 0.392422786011464)
+  Before: W = 0.96, p = 0.329   (W = 0.961026227342358, p = 0.32897412615474897)
+
+Paired t-test (Before minus After)
+  t(29) = 3.38, p = 0.00207, mean difference = 2.56, 95% CI [1.01, 4.11], d = 0.62, 95% CI [0.22, 1.00]
+  t = 3.383944395711936
+  df = 29.0
+  p = 0.0020650561056047606
+  mean difference = 2.5633333333333335
+  95% CI = 1.0140746272377235 to 4.112592039428943
+  d = 0.6178208929582052
+  d 95% CI = 0.22207101491941025 to 1.0046473350134384
+
+Not run by Quorum (quoted in the lesson): Shapiro-Wilk test of the differences
+  W = 0.93, p = 0.060   (W = 0.933397476101963, p = 0.0604820603252244)

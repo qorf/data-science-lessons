@@ -1,0 +1,7 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+We conducted a one-way multivariate analysis of variance (MANOVA) using the Quorum programming language (N = 60). Our model had three numerical outputs (reading, writing and speaking) and one categorical input (track). Because there were several numerical outputs, they were compared together, so that testing each one separately wouldn't inflate the chance of a false positive. No data were missing. Reading (Evening) had M = 70.09 (SD = 6.53, n = 30); reading (Morning) had M = 73.38 (SD = 7.90, n = 30); writing (Evening) had M = 67.41 (SD = 5.81, n = 30); writing (Morning) had M = 69.52 (SD = 7.52, n = 30); speaking (Evening) had M = 66.38 (SD = 8.50, n = 30); and speaking (Morning) had M = 68.46 (SD = 5.55, n = 30). Box's M test found that the covariance matrices did not differ significantly across the groups of track, M = 9.07, χ²(6) = 8.56, p = .200.
+
+The effect of track on the outputs together was not significant by Pillai's trace, V = 0.05, F(3, 56) = 1.06, p = .372.
+

@@ -1,0 +1,13 @@
+Data: N = 20 subjects
+  accuracy (Time1): M = 60.48, SD = 7.99, n = 20
+  accuracy (Time2): M = 65.04, SD = 8.36, n = 20
+  accuracy (Time3): M = 68.75, SD = 9.35, n = 20
+  speed (Time1): M = 40.33, SD = 5.59, n = 20
+  speed (Time2): M = 42.15, SD = 3.67, n = 20
+  speed (Time3): M = 46.02, SD = 6.37, n = 20
+
+Multivariate repeated measures (time within person), Pillai's trace
+  V = 0.70, F(4, 76) = 10.30, p < .001
+  V = 0.702866919081434
+  F = 10.295374976552338
+  p = 1.0262654624921328e-06

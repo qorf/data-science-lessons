@@ -1,0 +1,22 @@
+Data: N = 60
+  reading (Classroom): M = 71.23, SD = 6.60, n = 20
+  reading (Immersion): M = 75.02, SD = 7.77, n = 20
+  reading (Online): M = 68.94, SD = 6.72, n = 20
+  writing (Classroom): M = 70.68, SD = 5.59, n = 20
+  writing (Immersion): M = 70.50, SD = 6.22, n = 20
+  writing (Online): M = 64.22, SD = 6.55, n = 20
+  speaking (Classroom): M = 65.48, SD = 6.31, n = 20
+  speaking (Immersion): M = 73.02, SD = 6.06, n = 20
+  speaking (Online): M = 63.76, SD = 5.76, n = 20
+
+Box's M test of equal covariance matrices across program
+  M = 16.67, chi-squared(12) = 15.40, p = 0.220
+  M = 16.67160165432881
+  chi-squared = 15.404169949613756
+  p = 0.22007403703611103
+
+One-way MANOVA by program, Pillai's trace
+  V = 0.50, F(6, 112) = 6.19, p < .001
+  V = 0.4981891055747057
+  F = 6.1922110202074006
+  p = 1.2291234824940752e-05

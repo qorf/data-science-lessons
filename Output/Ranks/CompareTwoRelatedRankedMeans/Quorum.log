@@ -1,0 +1,7 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+We conducted a Wilcoxon signed-rank test using the Quorum programming language (N = 30 subjects). Our model had one numerical output (stress) and one repeated input (time), with each person measured repeatedly. Because the test was set to compare ranks (Nonparametric) and each person was measured at both levels of time, the measurements were compared with a Wilcoxon signed-rank test. No data were missing. Before the test, stress had Mdn = 22.80 (IQR = 10.18, n = 30) for After; and Mdn = 24.10 (IQR = 7.00, n = 30) for Before.
+
+Stress was significantly higher for Before (Mdn = 24.10) than for After (Mdn = 22.80), z = 3.13, p = .002, r = .57.
+

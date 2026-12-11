@@ -1,0 +1,44 @@
+Data: N = 30 subjects
+  Coached, Session1: M = 58.45, SD = 5.23, n = 15
+  Coached, Session2: M = 63.78, SD = 5.44, n = 15
+  Coached, Session3: M = 70.43, SD = 5.20, n = 15
+  SelfTaught, Session1: M = 56.05, SD = 4.93, n = 15
+  SelfTaught, Session2: M = 57.88, SD = 5.86, n = 15
+  SelfTaught, Session3: M = 61.01, SD = 5.48, n = 15
+
+Mauchly's test of sphericity for session (pooled within groups)
+  W = 0.90, p = 0.251, Greenhouse-Geisser epsilon = 0.91 (not significant: no correction)
+  W = 0.90261897385237877  p = 0.25078998543987485  epsilon = 0.91126051587616785 
+  (base R's mauchly.test: W = 0.90261897385230294 , p = 0.2507899854395903 )
+
+Mixed-design ANOVA
+  session: F(2, 56) = 71.73, MSE = 7.55, p < .001, generalized eta squared = 0.31
+    F = 71.730268117061811  MSE = 7.5491190476190662  p = 3.5749440772749128e-16  generalized eta squared = 0.30929426308521479 
+    Greenhouse-Geisser p (not used) = 6.1014767538528382e-15 
+  group: F(1, 28) = 11.01, MSE = 71.28, p = 0.003, generalized eta squared = 0.25
+    F = 11.013233317388504  MSE = 71.2775238095238  p = 0.0025176368001205681  generalized eta squared = 0.24504190810267704 
+  group x session: F(2, 56) = 12.24, MSE = 7.55, p < .001, generalized eta squared = 0.07
+    F = 12.239971236000304  MSE = 7.5491190476190662  p = 3.8905441899435997e-05  generalized eta squared = 0.070986956415965294 
+    Greenhouse-Geisser p (not used) = 7.4719033839434971e-05 
+  (base R's aov with Error: F = 11.013233317388517, 71.730268117061613, 12.239971236000336 )
+
+Tukey's HSD (first minus second)
+  Session1 and Session2: difference = -3.58, t(56) = -5.04, p < .001   (difference = -3.576666666666668, t = -5.0416879237272134, p = 1.5246214025599336e-05)
+  Session1 and Session3: difference = -8.46, t(56) = -11.93, p < .001   (difference = -8.4633333333333383, t = -11.929958656424414, p = 7.3127059962985186e-12)
+  Session2 and Session3: difference = -4.89, t(56) = -6.89, p < .001   (difference = -4.8866666666666703, t = -6.8882707326972019, p = 1.5824997534608087e-08)
+  Coached and SelfTaught: difference = 5.91, t(28) = 3.32, p = 0.003   (difference = 5.9066666666666663, t = 3.3186191883656226, p = 0.0025176368000672245)
+  Coached.Session1 and Coached.Session2: difference = -5.33, t(56) = -5.31, p < .001   (difference = -5.3266666666666467, t = -5.3093091591343233, p = 2.8082816222907425e-05)
+  Coached.Session1 and Coached.Session3: difference = -11.97, t(56) = -11.93, p < .001   (difference = -11.973333333333336, t = -11.934316958454673, p = 7.3200334682610446e-12)
+  Coached.Session1 and SelfTaught.Session1: difference = 2.40, t(56) = 2.39, p = 0.177   (difference = 2.4000000000000057, t = 2.3921793457927012, p = 0.1766434779974283)
+  Coached.Session1 and SelfTaught.Session2: difference = 0.57, t(56) = 0.57, p = 0.992   (difference = 0.57333333333333059, t = 0.57146506593936341, p = 0.99249950268711307)
+  Coached.Session1 and SelfTaught.Session3: difference = -2.55, t(56) = -2.55, p = 0.129   (difference = -2.5533333333333346, t = -2.5450130262183412, p = 0.12871905929700844)
+  Coached.Session2 and Coached.Session3: difference = -6.65, t(56) = -6.63, p < .001   (difference = -6.6466666666666896, t = -6.6250077993203487, p = 2.120045372588919e-07)
+  Coached.Session2 and SelfTaught.Session1: difference = 7.73, t(56) = 7.70, p < .001   (difference = 7.7266666666666524, t = 7.701488504927025, p = 3.5731729797205958e-09)
+  Coached.Session2 and SelfTaught.Session2: difference = 5.90, t(56) = 5.88, p < .001   (difference = 5.8999999999999773, t = 5.8807742250736874, p = 3.4578413795616214e-06)
+  Coached.Session2 and SelfTaught.Session3: difference = 2.77, t(56) = 2.76, p = 0.079   (difference = 2.7733333333333121, t = 2.7642961329159825, p = 0.078609792499410802)
+  Coached.Session3 and SelfTaught.Session1: difference = 14.37, t(56) = 14.33, p < .001   (difference = 14.373333333333342, t = 14.326496304247373, p = 7.3060446581507676e-12)
+  Coached.Session3 and SelfTaught.Session2: difference = 12.55, t(56) = 12.51, p < .001   (difference = 12.546666666666667, t = 12.505782024394035, p = 7.3128170186009811e-12)
+  Coached.Session3 and SelfTaught.Session3: difference = 9.42, t(56) = 9.39, p < .001   (difference = 9.4200000000000017, t = 9.3893039322363308, p = 1.3731238368563936e-11)
+  SelfTaught.Session1 and SelfTaught.Session2: difference = -1.83, t(56) = -1.82, p = 0.461   (difference = -1.8266666666666751, t = -1.8207142798533378, p = 0.46117093611868709)
+  SelfTaught.Session1 and SelfTaught.Session3: difference = -4.95, t(56) = -4.94, p < .001   (difference = -4.9533333333333402, t = -4.937192372011042, p = 0.00010591926624770043)
+  SelfTaught.Session2 and SelfTaught.Session3: difference = -3.13, t(56) = -3.12, p = 0.033   (difference = -3.1266666666666652, t = -3.1164780921577044, p = 0.032647812129198095)

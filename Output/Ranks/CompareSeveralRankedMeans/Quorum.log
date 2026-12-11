@@ -1,0 +1,18 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+We conducted a Kruskal-Wallis test using the Quorum programming language (N = 90). Our model had one ranked output (rating) and one categorical input (clinic). Because the output is ranked and clinic had more than two groups, the groups were compared with a Kruskal-Wallis test. No data were missing. Before the test, rating had Mdn = 3.00 (IQR = 1.00, n = 30) for East; Mdn = 4.00 (IQR = 1.00, n = 30) for North; and Mdn = 3.00 (IQR = 2.00, n = 30) for West.
+
+The ranks of rating differed significantly across the groups, H(2) = 12.48, p = .002, ε² = .14.
+
+Pairwise comparisons with Nemenyi's test showed that North and East differed significantly (difference = 22.07, p = .003); North and West differed significantly (difference = 16.73, p = .037); and East and West did not differ significantly (difference = -5.33, p = .716).
+
+
+===== Quorum: the listener program =====
+Quorum 14.51
+Build Successful
+H = 12.475114475117937, p = 0.0019546243789016478
+epsilon squared = 0.14016982556312288
+North and East: adjusted p = 0.0032536655756292424
+North and West: adjusted p = 0.037113905587091274
+East and West: adjusted p = 0.7156248215300554

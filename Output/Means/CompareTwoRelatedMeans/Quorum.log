@@ -1,0 +1,7 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+We conducted a paired t-test using the Quorum programming language (N = 30 subjects). Our model had one numerical output (stress) and one repeated input (time), with each person measured repeatedly. Because each person was measured at both levels of time, the two measurements were compared with a paired t-test. No data were missing. Before the test, stress had M = 22.52 (SD = 8.02, n = 30) for After; and M = 25.08 (SD = 5.53, n = 30) for Before. Shapiro-Wilk tests of normality gave W = .96, p = .392, for After; and W = .96, p = .329, for Before. No group differed significantly from a normal distribution.
+
+The mean of stress was significantly higher for Before (M = 25.08) than for After (M = 22.52), t(29) = 3.38, p = .002, mean difference = 2.56, 95% CI [1.01, 4.11], d = 0.62, 95% CI [0.22, 1.00].
+

@@ -1,0 +1,24 @@
+Data: N = 20 subjects
+  Reading, Bright: M = 10.88, SD = 2.70, n = 20
+  Reading, Dim: M = 12.24, SD = 2.85, n = 20
+  Typing, Bright: M = 12.14, SD = 2.14, n = 20
+  Typing, Dim: M = 17.45, SD = 2.10, n = 20
+
+Two-way repeated measures ANOVA
+  task: F(1, 19) = 62.97, MSE = 3.34, p < .001, generalized eta squared = 0.31
+    F = 62.970443543858856  MSE = 3.3392828947368436  p = 1.8900646973727775e-07  generalized eta squared = 0.31206543284423782 
+  lighting: F(1, 19) = 59.73, MSE = 3.73, p < .001, generalized eta squared = 0.32
+    F = 59.730779746522863  MSE = 3.7297039473684208  p = 2.7876782895075336e-07  generalized eta squared = 0.32459679585821594 
+  task x lighting: F(1, 19) = 37.31, MSE = 2.09, p < .001, generalized eta squared = 0.14
+    F = 37.309747996176348  MSE = 2.0856513157894967  p = 7.1422922620507833e-06  generalized eta squared = 0.14374017087070304 
+  (base R's aov with Error: F = 62.970443543859012, 59.730779746522956, 37.309747996176824 )
+
+Tukey's HSD (first minus second)
+  Reading and Typing: difference = -3.24, t(19) = -7.94, p < .001   (difference = -3.2424999999999997, t = -7.9353918330387971, p = 1.8900635856411441e-07)
+  Dim and Bright: difference = 3.34, t(19) = 7.73, p < .001   (difference = 3.3375000000000004, t = 7.7285690620271268, p = 2.7876752783928538e-07)
+  Reading.Dim and Reading.Bright: difference = 1.37, t(19) = 2.99, p = 0.035   (difference = 1.3650000000000002, t = 2.9889028523847547, p = 0.034820350063405781)
+  Reading.Dim and Typing.Dim: difference = -5.21, t(19) = -11.42, p < .001   (difference = -5.2149999999999981, t = -11.419141666803288, p = 3.4049127961566228e-09)
+  Reading.Dim and Typing.Bright: difference = 0.10, t(19) = 0.21, p = 0.997   (difference = 0.095000000000000639, t = 0.20801887983630299, p = 0.99670357700049217)
+  Reading.Bright and Typing.Dim: difference = -6.58, t(19) = -14.41, p < .001   (difference = -6.5799999999999983, t = -14.408044519188042, p = 6.5050853592651947e-11)
+  Reading.Bright and Typing.Bright: difference = -1.27, t(19) = -2.78, p = 0.053   (difference = -1.2699999999999996, t = -2.7808839725484518, p = 0.053211784378100813)
+  Typing.Dim and Typing.Bright: difference = 5.31, t(19) = 11.63, p < .001   (difference = 5.3099999999999987, t = 11.62716054663959, p = 2.5172821604968476e-09)

@@ -1,0 +1,30 @@
+Data: N = 80 
+  score: M = 66.86, SD = 8.71, n = 80
+
+Likelihood ratio test of the fixed effects (maximum likelihood fits)
+  chi-squared(1) = 36.18, p < .001
+  chi-squared = 36.183496342028718 
+  p = 1.7958498342198162e-09 
+
+Fixed effects (REML)
+  (Intercept): B = 59.71, SE = 2.26, 95% CI [55.29, 64.13], z = 26.48, p < .001
+    B = 59.713031892766047 
+    SE = 2.2553360964966926 
+    95% CI = 55.292654370599379 to 64.133409414932714 
+    z = 26.476334053057894 
+    p = 1.8157666141502076e-154 
+  hours: B = 1.40, SE = 0.21, 95% CI [0.99, 1.81], z = 6.69, p < .001
+    B = 1.4013179219684275 
+    SE = 0.20955698309869969 
+    95% CI = 0.99059378238610751 to 1.8120420615507475 
+    z = 6.6870495139186934 
+    p = 2.2771485138671589e-11 
+
+Variances (REML)
+  intercepts = 29.14, residuals = 24.23, intraclass correlation = 0.55
+  intercepts = 29.140153245726889 
+  residuals = 24.234783094615093 
+  intraclass correlation = 0.54595200001582211 
+  AIC = 506.66, BIC = 516.19
+  AIC = 506.66489371108065 
+  BIC = 516.19300024977622 

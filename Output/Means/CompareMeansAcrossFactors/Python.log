@@ -1,0 +1,45 @@
+Data: N = 60
+  Spoken, Delayed: M = 65.64, SD = 7.01, n = 10
+  Spoken, Immediate: M = 80.39, SD = 8.29, n = 10
+  Spoken, None: M = 66.88, SD = 3.42, n = 10
+  Written, Delayed: M = 66.31, SD = 6.41, n = 10
+  Written, Immediate: M = 70.21, SD = 8.42, n = 10
+  Written, None: M = 66.45, SD = 6.30, n = 10
+
+Brown-Forsythe test of equal variances across the cells (Levene's test, median center)
+  F(5, 54) = 1.16, p = 0.340   (F = 1.1617486114712683, p = 0.339938953803858)
+
+Factorial ANOVA, Type II sums of squares
+  feedback: F(1, 54) = 3.52, MSE = 46.85, p = 0.0662, partial eta squared = 0.06, 95% CI [0.00, 0.21]
+    SS = 164.67266666666683  F = 3.515152713036113  p = 0.06622239463660246
+    partial eta squared = 0.061116984780940777  95% CI = 0.0 to 0.20997292374362386
+  timing: F(2, 54) = 11.53, MSE = 46.85, p = 6.78e-05, partial eta squared = 0.30, 95% CI [0.10, 0.45]
+    SS = 1079.9663333333338  F = 11.526644535030082  p = 6.780623214396732e-05
+    partial eta squared = 0.2991863079212507  95% CI = 0.09687548489184258 to 0.45200317262527206
+  feedback x timing: F(2, 54) = 3.81, MSE = 46.85, p = 0.0284, partial eta squared = 0.12, 95% CI [0.00, 0.27]
+    SS = 356.65833333333285  F = 3.806668506138244  p = 0.028406241610164217
+    partial eta squared = 0.12356637996671932  95% CI = 0.0 to 0.2739154270003626
+  MSE = 46.84651851851851
+  Model: F(5, 54) = 6.84, p = 5.26e-05, R squared = 0.39, 95% CI [0.14, 0.50]
+    F = 6.836355759074551  p = 5.260860269140099e-05  R squared = 0.38762859246343995  95% CI = 0.1368129910004878 to 0.5027289162065615
+
+Tukey's HSD (first minus second), MSE and df from the model
+  Written and Spoken: difference = -3.31, t(54) = -1.87, p = 0.066   (difference = -3.3133333333333326, t = -1.8748740525795613, p = 0.06622239463660384)
+  Immediate and Delayed: difference = 9.32, t(54) = 4.31, p < .001   (difference = 9.324999999999989, t = 4.308342092001703, p = 0.00020412967388627745)
+  Immediate and None: difference = 8.64, t(54) = 3.99, p < .001   (difference = 8.635000000000005, t = 3.989547878223568, p = 0.0005805638735643104)
+  Delayed and None: difference = -0.69, t(54) = -0.32, p = 0.946   (difference = -0.6899999999999835, t = -0.3187942137781348, p = 0.9455760621249318)
+  Written.Immediate and Written.Delayed: difference = 3.90, t(54) = 1.27, p = 0.798   (difference = 3.9000000000000057, t = 1.2741218064140278, p = 0.7975822534841766)
+  Written.Immediate and Written.None: difference = 3.76, t(54) = 1.23, p = 0.821   (difference = 3.759999999999991, t = 1.2283841005427503, p = 0.8210528922729357)
+  Written.Immediate and Spoken.Immediate: difference = -10.18, t(54) = -3.33, p = 0.019   (difference = -10.180000000000007, t = -3.3257846126396906, p = 0.01880554174156035)
+  Written.Immediate and Spoken.Delayed: difference = 4.57, t(54) = 1.49, p = 0.670   (difference = 4.570000000000007, t = 1.4930093987979765, p = 0.6700915344231948)
+  Written.Immediate and Spoken.None: difference = 3.33, t(54) = 1.09, p = 0.884   (difference = 3.3300000000000125, t = 1.087904003938134, p = 0.8840873027552911)
+  Written.Delayed and Written.None: difference = -0.14, t(54) = -0.05, p = 1.000   (difference = -0.14000000000001478, t = -0.045737705871277554, p = 0.9999999700455784)
+  Written.Delayed and Spoken.Immediate: difference = -14.08, t(54) = -4.60, p < .001   (difference = -14.080000000000013, t = -4.599906419053719, p = 0.0003588181451354977)
+  Written.Delayed and Spoken.Delayed: difference = 0.67, t(54) = 0.22, p = 1.000   (difference = 0.6700000000000017, t = 0.21888759238394861, p = 0.9999268615368486)
+  Written.Delayed and Spoken.None: difference = -0.57, t(54) = -0.19, p = 1.000   (difference = -0.5699999999999932, t = -0.18621780247589387, p = 0.9999671435431576)
+  Written.None and Spoken.Immediate: difference = -13.94, t(54) = -4.55, p < .001   (difference = -13.939999999999998, t = -4.554168713182441, p = 0.00041864848789108233)
+  Written.None and Spoken.Delayed: difference = 0.81, t(54) = 0.26, p = 1.000   (difference = 0.8100000000000165, t = 0.2646252982552262, p = 0.9998136192486998)
+  Written.None and Spoken.None: difference = -0.43, t(54) = -0.14, p = 1.000   (difference = -0.4299999999999784, t = -0.14048009660461633, p = 0.9999918994002208)
+  Spoken.Immediate and Spoken.Delayed: difference = 14.75, t(54) = 4.82, p < .001   (difference = 14.750000000000014, t = 4.818794011437667, p = 0.00016996408330804957)
+  Spoken.Immediate and Spoken.None: difference = 13.51, t(54) = 4.41, p < .001   (difference = 13.51000000000002, t = 4.413688616577825, p = 0.0006692667552886666)
+  Spoken.Delayed and Spoken.None: difference = -1.24, t(54) = -0.41, p = 0.999   (difference = -1.2399999999999949, t = -0.4051053948598425, p = 0.99851895560999)

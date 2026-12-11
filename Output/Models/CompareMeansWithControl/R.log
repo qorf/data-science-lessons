@@ -1,0 +1,52 @@
+Data: N = 60 
+  posttest (Mentoring): M = 65.92, SD = 9.84, n = 20
+  posttest (Standard): M = 52.41, SD = 8.25, n = 20
+  posttest (Workshop): M = 60.52, SD = 6.49, n = 20
+  pretest: M = 50.01, SD = 9.91
+
+Homogeneity of regression slopes (program x pretest)
+  F(2, 54) = 0.03, p = 0.973
+  F = 0.026908333899291148 
+  p = 0.97346351376562379 
+
+ANCOVA, Type II
+  pretest: F(1, 56) = 118.74, MSE = 22.50, p < .001, partial eta squared = 0.68, 95% CI [0.53, 0.76]
+    F = 118.73693446388944 
+    MSE = 22.501224552571813 
+    p = 1.8570969294935094e-15 
+    partial eta squared = 0.67951824168248309 
+    95% CI = 0.52846082914898218 to 0.76344702577603984 
+  program: F(2, 56) = 18.96, MSE = 22.50, p < .001, partial eta squared = 0.40, 95% CI [0.19, 0.54]
+    F = 18.963542707219293 
+    MSE = 22.501224552571813 
+    p = 5.1418696283813372e-07 
+    partial eta squared = 0.40379284896461171 
+    95% CI = 0.19344239507794803 to 0.54087826577356823 
+
+Adjusted means (pretest at its mean)
+  Mentoring: M = 63.79, 95% CI [61.63, 65.96]
+    M = 63.794979075123003 
+    95% CI = 61.634548760387091 to 65.955409389858914 
+  Standard: M = 54.44, 95% CI [52.28, 56.60]
+    M = 54.439552645855848 
+    95% CI = 52.282385734449804 to 56.596719557261892 
+  Workshop: M = 60.63, 95% CI [58.50, 62.75]
+    M = 60.625468279021113 
+    95% CI = 58.500572540590909 to 62.750364017451318 
+
+Pairwise differences of the adjusted means, Bonferroni
+  Mentoring - Standard: difference = 9.36, SE = 1.55, t(56) = 6.05, p < .001
+    difference = 9.3554264292671565 
+    SE = 1.5476240455073556 
+    t = 6.0450252478470503 
+    p = 3.8522146839532487e-07 
+  Mentoring - Workshop: difference = 3.17, SE = 1.51, t(56) = 2.09, p = 0.122
+    difference = 3.1695107961018905 
+    SE = 1.5138807260346834 
+    t = 2.0936330990908436 
+    p = 0.12249878482974955 
+  Standard - Workshop: difference = -6.19, SE = 1.51, t(56) = -4.10, p < .001
+    difference = -6.1859156331652656 
+    SE = 1.5103977854104911 
+    t = -4.0955539612924401 
+    p = 0.00041066186150093688 

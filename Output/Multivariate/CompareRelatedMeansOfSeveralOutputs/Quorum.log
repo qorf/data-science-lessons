@@ -1,0 +1,7 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+We conducted a one-way multivariate repeated measures analysis of variance using the Quorum programming language (N = 20 subjects). Our model had two numerical outputs (accuracy and speed) and one repeated input (time), with each person measured repeatedly. Because there were several numerical outputs, they were compared together, so that testing each one separately wouldn't inflate the chance of a false positive. No data were missing. Accuracy (Time1) had M = 60.48 (SD = 7.99, n = 20); accuracy (Time2) had M = 65.04 (SD = 8.36, n = 20); accuracy (Time3) had M = 68.76 (SD = 9.35, n = 20); speed (Time1) had M = 40.33 (SD = 5.59, n = 20); speed (Time2) had M = 42.15 (SD = 3.67, n = 20); and speed (Time3) had M = 46.02 (SD = 6.37, n = 20).
+
+The effect of time on the outputs together was significant by Pillai's trace, V = 0.70, F(4, 76) = 10.30, p < .001.
+

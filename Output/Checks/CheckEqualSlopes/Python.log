@@ -1,0 +1,7 @@
+Data: N = 60
+  Mentoring: n = 20, slope of posttest on pretest = 0.72
+  Standard: n = 20, slope of posttest on pretest = 0.69
+  Workshop: n = 20, slope of posttest on pretest = 0.69
+
+Homogeneity of regression slopes (pretest x program interaction)
+  F(2, 54) = 0.03, p = 0.973   (F = 0.026908333899311788, p = 0.9734635137656037)

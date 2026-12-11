@@ -1,0 +1,4 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+Before the analysis of covariance, we analyzed the homogeneity of regression slopes, to check that the relationship between pretest and posttest was the same in every group, as the ANCOVA assumes: if it differed, the difference between the groups would depend on the value of pretest, and a single adjusted comparison could mislead. We tested this with the pretest × program interaction. The added terms were not significant, F(2, 54) = 0.03, p = .973, so the regression slopes were treated as equal across groups.

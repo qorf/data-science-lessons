@@ -1,0 +1,4 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+Pairwise comparisons with Welch's t-tests with a Bonferroni correction showed that Small and Medium did not differ significantly (difference = 1.65, t(33.70) = 0.64, p = 1.000); Small and Large differed significantly (difference = 10.53, t(49.94) = 3.11, p = .009); and Medium and Large differed significantly (difference = 8.88, t(61.66) = 2.49, p = .046).

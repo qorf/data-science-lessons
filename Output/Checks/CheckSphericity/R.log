@@ -1,0 +1,14 @@
+Data: 25 people, 4 weeks
+  Week1: M = 30.78, SD = 4.40
+  Week2: M = 29.90, SD = 4.34
+  Week3: M = 27.43, SD = 5.15
+  Week4: M = 23.36, SD = 8.41
+
+Mauchly's test of sphericity, week
+  W = 0.02, chi-squared(5) = 92.08, p = 3.01e-18; Greenhouse-Geisser epsilon = 0.37, Huynh-Feldt epsilon = 0.38
+  W = 0.017379173199837093 
+  chi-squared = 92.081413192939209 
+  p = 3.005027735608764e-18 
+  p from mauchly.test = 3.0189123150075003e-18 
+  Greenhouse-Geisser epsilon = 0.37464028990330872 
+  Huynh-Feldt epsilon = 0.38028110199170051 

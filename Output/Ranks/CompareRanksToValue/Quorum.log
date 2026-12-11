@@ -1,0 +1,7 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+We conducted a one-sample Wilcoxon signed-rank test using the Quorum programming language (N = 90). Our model had one ranked output (rating). Because the output is ranked and there were no groups, the values were compared with 3.00 by a one-sample Wilcoxon signed-rank test. No data were missing. Rating had Mdn = 3.00 (IQR = 2.00, n = 90).
+
+Values of rating did not tend to fall significantly above or below 3.00, z = 0.56, p = .577, r = .07; the 33 values equal to 3.00 were left out, leaving n = 57.
+

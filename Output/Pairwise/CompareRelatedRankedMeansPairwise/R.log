@@ -1,0 +1,31 @@
+Data: N = 100 rows, 25 people
+  Week1: mean rank = 3.46   (3.46)
+  Week2: mean rank = 2.96   (2.96)
+  Week3: mean rank = 2.12   (2.1200000000000001)
+  Week4: mean rank = 1.46   (1.46)
+
+Nemenyi's test for related samples (standard error = 0.36514837167011072 )
+  Week1 and Week2: difference = 0.50, p = .519
+    difference = 0.5 
+    z = 1.3693063937629153 
+    p = 0.51869376767879416 
+  Week1 and Week3: difference = 1.34, p = .001
+    difference = 1.3399999999999999 
+    z = 3.669741135284613 
+    p = 0.0013866781393282457 
+  Week1 and Week4: difference = 2.00, p < .001
+    difference = 2 
+    z = 5.4772255750516612 
+    p = 2.5863114294644163e-07 
+  Week2 and Week3: difference = 0.84, p = .098
+    difference = 0.83999999999999986 
+    z = 2.3004347415216975 
+    p = 0.097893398054335612 
+  Week2 and Week4: difference = 1.50, p < .001
+    difference = 1.5 
+    z = 4.1079191812887466 
+    p = 0.00023347015167096696 
+  Week3 and Week4: difference = 0.66, p = .270
+    difference = 0.66000000000000014 
+    z = 1.8074844397670486 
+    p = 0.26970390652480236 

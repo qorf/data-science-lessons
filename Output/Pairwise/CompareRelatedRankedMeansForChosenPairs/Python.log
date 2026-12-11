@@ -1,0 +1,37 @@
+Data: N = 100 rows, 25 people
+  Week1: mean rank = 3.46   (3.46)
+  Week2: mean rank = 2.96   (2.96)
+  Week3: mean rank = 2.12   (2.12)
+  Week4: mean rank = 1.46   (1.46)
+
+Dunn's test for related samples, Bonferroni correction (standard error = 0.3651483716701107 )
+  Week1 and Week2: difference = 0.50, z = 1.37, p = 1.000
+    difference = 0.5
+    z = 1.3693063937629153
+    p (unadjusted) = 0.17090352023079747
+    p (Bonferroni) = 1.0
+  Week1 and Week3: difference = 1.34, z = 3.67, p = .001
+    difference = 1.3399999999999999
+    z = 3.669741135284613
+    p (unadjusted) = 0.00024279621360694052
+    p (Bonferroni) = 0.0014567772816416432
+  Week1 and Week4: difference = 2.00, z = 5.48, p < .001
+    difference = 2.0
+    z = 5.477225575051661
+    p (unadjusted) = 4.3204630578274876e-08
+    p (Bonferroni) = 2.5922778346964925e-07
+  Week2 and Week3: difference = 0.84, z = 2.30, p = .129
+    difference = 0.8399999999999999
+    z = 2.3004347415216975
+    p (unadjusted) = 0.02142360247481348
+    p (Bonferroni) = 0.12854161484888088
+  Week2 and Week4: difference = 1.50, z = 4.11, p < .001
+    difference = 1.5
+    z = 4.107919181288747
+    p (unadjusted) = 3.992397476901316e-05
+    p (Bonferroni) = 0.00023954384861407896
+  Week3 and Week4: difference = 0.66, z = 1.81, p = .424
+    difference = 0.6600000000000001
+    z = 1.8074844397670486
+    p (unadjusted) = 0.0706867786802161
+    p (Bonferroni) = 0.42412067208129656

@@ -1,0 +1,18 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+We conducted a mixed-design analysis of variance (ANOVA) using the Quorum programming language (N = 30 subjects). Our model had one numerical output (score), one categorical input (group) and one repeated input (session), with each person measured repeatedly. Because group varied between subjects and session within each person, the means were compared with a mixed-design ANOVA. No data were missing. Before the test, score had M = 58.45 (SD = 5.23, n = 15) for Coached, Session1; M = 63.78 (SD = 5.44, n = 15) for Coached, Session2; M = 70.43 (SD = 5.20, n = 15) for Coached, Session3; M = 56.05 (SD = 4.93, n = 15) for SelfTaught, Session1; M = 57.88 (SD = 5.86, n = 15) for SelfTaught, Session2; and M = 61.01 (SD = 5.48, n = 15) for SelfTaught, Session3.
+
+The effect of session on score was significant, F(2, 56) = 71.73, MSE = 7.55, p < .001, ηG² = .31. The effect of group on score was significant, F(1, 28) = 11.01, MSE = 71.28, p = .003, ηG² = .25. The group × session interaction was significant, F(2, 56) = 12.24, MSE = 7.55, p < .001, ηG² = .07.
+
+Pairwise comparisons with Tukey's HSD showed that Session1 and Session2 differed significantly (difference = -3.58, t(56) = -5.04, p < .001); Session1 and Session3 differed significantly (difference = -8.46, t(56) = -11.93, p < .001); Session2 and Session3 differed significantly (difference = -4.89, t(56) = -6.89, p < .001); Coached and SelfTaught differed significantly (difference = 5.91, t(28) = 3.32, p = .003); Coached.Session1 and Coached.Session2 differed significantly (difference = -5.33, t(56) = -5.31, p < .001); Coached.Session1 and Coached.Session3 differed significantly (difference = -11.97, t(56) = -11.93, p < .001); Coached.Session1 and SelfTaught.Session1 did not differ significantly (difference = 2.40, t(56) = 2.39, p = .177); Coached.Session1 and SelfTaught.Session2 did not differ significantly (difference = 0.57, t(56) = 0.57, p = .992); Coached.Session1 and SelfTaught.Session3 did not differ significantly (difference = -2.55, t(56) = -2.55, p = .129); Coached.Session2 and Coached.Session3 differed significantly (difference = -6.65, t(56) = -6.63, p < .001); Coached.Session2 and SelfTaught.Session1 differed significantly (difference = 7.73, t(56) = 7.70, p < .001); Coached.Session2 and SelfTaught.Session2 differed significantly (difference = 5.90, t(56) = 5.88, p < .001); Coached.Session2 and SelfTaught.Session3 did not differ significantly (difference = 2.77, t(56) = 2.76, p = .079); Coached.Session3 and SelfTaught.Session1 differed significantly (difference = 14.37, t(56) = 14.33, p < .001); Coached.Session3 and SelfTaught.Session2 differed significantly (difference = 12.55, t(56) = 12.51, p < .001); Coached.Session3 and SelfTaught.Session3 differed significantly (difference = 9.42, t(56) = 9.39, p < .001); SelfTaught.Session1 and SelfTaught.Session2 did not differ significantly (difference = -1.83, t(56) = -1.82, p = .461); SelfTaught.Session1 and SelfTaught.Session3 differed significantly (difference = -4.95, t(56) = -4.94, p < .001); and SelfTaught.Session2 and SelfTaught.Session3 differed significantly (difference = -3.13, t(56) = -3.12, p = .033).
+
+
+===== Quorum: the listener program =====
+Quorum 14.51
+Build Successful
+session: Mauchly's W = 0.9026189738523787, p = 0.25078998543987485
+    p = 3.574944077274728E-16, Greenhouse-Geisser p = 6.101476753852566E-15
+group:session: Mauchly's W = 0.9026189738523787, p = 0.25078998543987485
+    p = 3.8905441899432724E-5, Greenhouse-Geisser p = 7.471903383942943E-5
+Session 3: difference = 9.41999999999998, adjusted p = 6.358136239725809E-12

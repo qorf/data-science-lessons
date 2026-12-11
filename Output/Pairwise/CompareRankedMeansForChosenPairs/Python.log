@@ -1,0 +1,12 @@
+Data: N = 90
+  North: Mdn = 4.00, mean rank = 58.43, n = 30   (mean rank 58.43333333333333)
+  East: Mdn = 3.00, mean rank = 36.37, n = 30   (mean rank 36.36666666666667)
+  West: Mdn = 3.00, mean rank = 41.70, n = 30   (mean rank 41.7)
+
+Dunn's test (tie correction), Bonferroni correction
+  North and East: difference = 22.07, z = 3.38, p = 0.002
+      difference = 22.066666666666663  z = 3.384663365471666  p = 0.002137967902186355  unadjusted p = 0.0007126559673954516
+  North and West: difference = 16.73, z = 2.57, p = 0.031
+      difference = 16.733333333333327  z = 2.56661783907368  p = 0.030808717430041176  unadjusted p = 0.010269572476680392
+  East and West: difference = -5.33, z = -0.82, p = 1.000
+      difference = -5.333333333333336  z = -0.8180455263979862  p = 1.0  unadjusted p = 0.4133311918553296

@@ -1,0 +1,7 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+We conducted a chi-squared goodness-of-fit test using the Quorum programming language (N = 100). Our model had one categorical output (major). With no groups, the categories were compared with equal frequencies. No data were missing. The counts of major were Biology, n = 38 (38.0%); Business, n = 24 (24.0%); Education, n = 20 (20.0%); and Engineering, n = 18 (18.0%).
+
+The categories of major were significantly different from equally common, χ²(3, N = 100) = 9.76, p = .021, w = 0.31, 95% CI [0.04, 0.48].
+

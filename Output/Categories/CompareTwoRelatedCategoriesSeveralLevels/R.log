@@ -1,0 +1,17 @@
+Data: N = 50 subjects
+  After, High: n = 19 (38.0%)
+  After, Low: n = 17 (34.0%)
+  After, Medium: n = 14 (28.0%)
+  Before, High: n = 10 (20.0%)
+  Before, Low: n = 22 (44.0%)
+  Before, Medium: n = 18 (36.0%)
+
+Before (rows) by After (columns)
+        After
+Before   Low Medium High
+  Low     14      7    1
+  Medium   3      6    9
+  High     0      1    9
+
+McNemar-Bowker test of symmetry
+  chi-squared(3) = 9.00, p = 0.029   (chi-squared = 9, p = 0.029290886534888226)

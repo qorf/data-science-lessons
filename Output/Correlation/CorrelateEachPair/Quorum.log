@@ -1,0 +1,7 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+We conducted a Pearson correlation using the Quorum programming language (N = 60). Our model had four numerical outputs (hours, sleep, practiceTests and exam). No data were missing. Hours had M = 10.66 (SD = 4.91, n = 60); sleep had M = 7.11 (SD = 0.94, n = 60); practiceTests had M = 3.12 (SD = 1.60, n = 60); and exam had M = 80.07 (SD = 10.60, n = 60).
+
+hours and sleep were not significantly correlated, r(58) = .03, p = .792, 95% CI [-.22, .29]; hours and practiceTests were not significantly correlated, r(58) = .10, p = .463, 95% CI [-.16, .34]; hours and exam were significantly positively correlated, r(58) = .72, p < .001, 95% CI [.58, .83]; sleep and practiceTests were not significantly correlated, r(58) = -.09, p = .484, 95% CI [-.34, .17]; sleep and exam were not significantly correlated, r(58) = .22, p = .086, 95% CI [-.03, .45]; and practiceTests and exam were not significantly correlated, r(58) = .17, p = .183, 95% CI [-.08, .41].
+

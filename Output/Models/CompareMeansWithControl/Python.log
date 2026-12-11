@@ -1,0 +1,52 @@
+Data: N = 60
+  posttest (Mentoring): M = 65.92, SD = 9.84, n = 20
+  posttest (Standard): M = 52.41, SD = 8.25, n = 20
+  posttest (Workshop): M = 60.52, SD = 6.49, n = 20
+  pretest: M = 50.01, SD = 9.91
+
+Homogeneity of regression slopes (program x pretest)
+  F(2, 54) = 0.03, p = 0.973
+  F = 0.026908333899287012
+  p = 0.9734635137656278
+
+ANCOVA, Type II
+  pretest: F(1, 56) = 118.74, MSE = 22.50, p < .001, partial eta squared = 0.68, 95% CI [0.53, 0.76]
+    F = 118.73693446388752
+    MSE = 22.50122455257179
+    p = 1.8570969294940935e-15
+    partial eta squared = 0.6795182416824797
+    95% CI = 0.5284608300967956 to 0.7634470261116549
+  program: F(2, 56) = 18.96, MSE = 22.50, p < .001, partial eta squared = 0.40, 95% CI [0.19, 0.54]
+    F = 18.963542707219183
+    MSE = 22.50122455257179
+    p = 5.141869628381691e-07
+    partial eta squared = 0.4037928489646103
+    95% CI = 0.19344239610408387 to 0.5408782661549122
+
+Adjusted means (pretest at its mean)
+  Mentoring: M = 63.79, 95% CI [61.63, 65.96]
+    M = 63.79497907512291
+    95% CI = 61.63454876038702 to 65.9554093898588
+  Standard: M = 54.44, 95% CI [52.28, 56.60]
+    M = 54.43955264585579
+    95% CI = 52.282385734449754 to 56.59671955726183
+  Workshop: M = 60.63, 95% CI [58.50, 62.75]
+    M = 60.62546827902101
+    95% CI = 58.500572540590795 to 62.75036401745122
+
+Pairwise differences of the adjusted means, Bonferroni
+  Mentoring - Standard: difference = 9.36, SE = 1.55, t(56) = 6.05, p < .001
+    difference = 9.35542642926712
+    SE = 1.5476240455073542
+    t = 6.045025247847032
+    p = 3.852214683953502e-07
+  Mentoring - Workshop: difference = 3.17, SE = 1.51, t(56) = 2.09, p = 0.122
+    difference = 3.169510796101901
+    SE = 1.513880726034683
+    t = 2.093633099090851
+    p = 0.12249878482974745
+  Standard - Workshop: difference = -6.19, SE = 1.51, t(56) = -4.10, p < .001
+    difference = -6.185915633165218
+    SE = 1.5103977854104882
+    t = -4.095553961292416
+    p = 0.0004106618615009679

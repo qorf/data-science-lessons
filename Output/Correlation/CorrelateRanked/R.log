@@ -1,0 +1,10 @@
+Data: N = 90 
+  rating: Mdn = 3.00, IQR = 2.00, n = 90   (Mdn = 3, IQR = 2)
+  returns: Mdn = 2.00, IQR = 3.00, n = 90   (Mdn = 2, IQR = 3)
+
+Spearman rank correlation, returns and rating
+  rs(88) = 0.68, p = 1.52e-13, 95% CI [0.54, 0.79]
+  rs = 0.68097103997329578 
+  t = 8.7231794982556394 
+  p = 1.5243882747363594e-13 
+  95% CI = 0.53541137246915327 to 0.78724489175383172 

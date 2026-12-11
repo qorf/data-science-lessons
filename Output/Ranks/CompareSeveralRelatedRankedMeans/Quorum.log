@@ -1,0 +1,9 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+We conducted a Friedman test using the Quorum programming language (N = 25 subjects). Our model had one numerical output (recall) and one repeated input (week), with each person measured repeatedly. Because the test was set to compare ranks (Nonparametric) and each person was measured at more than two levels of week, the measurements were compared with a Friedman test. No data were missing. Before the test, recall had Mdn = 31.50 (IQR = 5.80, n = 25) for Week1; Mdn = 29.60 (IQR = 6.00, n = 25) for Week2; Mdn = 27.60 (IQR = 5.90, n = 25) for Week3; and Mdn = 24.60 (IQR = 9.00, n = 25) for Week4.
+
+The ranks of recall differed significantly across the measurements, χ²(3) = 35.82, p < .001, W = .48.
+
+Pairwise comparisons with Nemenyi's test showed that Week1 and Week2 did not differ significantly (difference = 0.50, p = .519); Week1 and Week3 differed significantly (difference = 1.34, p = .001); Week1 and Week4 differed significantly (difference = 2.00, p < .001); Week2 and Week3 did not differ significantly (difference = 0.84, p = .098); Week2 and Week4 differed significantly (difference = 1.50, p < .001); and Week3 and Week4 did not differ significantly (difference = 0.66, p = .270).
+

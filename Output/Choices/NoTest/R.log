@@ -1,0 +1,7 @@
+Design:
+  program: categorical input
+  pretest: numerical input
+  posttest: numerical output
+
+No test: Mixing categorical inputs with numerical or ranked ones needs the categories turned into numbers (encoding), which isn't here yet.
+Mixing categorical inputs with numerical or ranked ones needs the categories turned into numbers (encoding), which isn't here yet.

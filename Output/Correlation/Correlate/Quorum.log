@@ -1,0 +1,7 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+We conducted a Pearson correlation using the Quorum programming language (N = 60). Our model had one numerical output (exam) and one numerical input (hours). No data were missing. Hours had M = 10.66 (SD = 4.91, n = 60); and exam had M = 80.07 (SD = 10.60, n = 60).
+
+exam and hours were significantly positively correlated, r(58) = .72, p < .001, 95% CI [.58, .83].
+

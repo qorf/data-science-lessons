@@ -1,0 +1,21 @@
+Data: N = 80 
+  Lecture: M = 70.35, SD = 10.13, n = 20
+  Discussion: M = 77.80, SD = 7.51, n = 20
+  Project: M = 79.77, SD = 9.07, n = 20
+  Online: M = 68.58, SD = 5.87, n = 20
+
+Residual mean square = 68.93, df = 76   (68.932467105263171)
+
+Pairwise comparisons of estimated marginal means, Bonferroni correction
+  Lecture and Discussion: difference = -7.45, t(76) = -2.84, p = 0.035
+      difference = -7.4500000000000028  t = -2.8375554799750851  p = 0.034955713403159276  unadjusted p = 0.0058259522338598791 
+  Lecture and Project: difference = -9.42, t(76) = -3.59, p = 0.004
+      difference = -9.4150000000000116  t = -3.5859845428141526  p = 0.0035471868690192384  unadjusted p = 0.00059119781150320644 
+  Lecture and Online: difference = 1.77, t(76) = 0.67, p = 1.000
+      difference = 1.7699999999999956  t = 0.6741574764504541  p = 1  unadjusted p = 0.50225663095645756 
+  Discussion and Project: difference = -1.97, t(76) = -0.75, p = 1.000
+      difference = -1.9650000000000087  t = -0.74842906283906929  p = 1  unadjusted p = 0.45651133429340429 
+  Discussion and Online: difference = 9.22, t(76) = 3.51, p = 0.005
+      difference = 9.2199999999999989  t = 3.5117129564255398  p = 0.0045167319992934496  unadjusted p = 0.0007527886665489083 
+  Project and Online: difference = 11.19, t(76) = 4.26, p < .001
+      difference = 11.185000000000008  t = 4.2601420192646078  p = 0.00034740864773680604  unadjusted p = 5.7901441289467675e-05 

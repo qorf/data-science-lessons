@@ -1,0 +1,23 @@
+Data: N = 60 
+  posttest (Mentoring): M = 65.92, SD = 9.84, n = 20
+  posttest (Standard): M = 52.41, SD = 8.25, n = 20
+  posttest (Workshop): M = 60.52, SD = 6.49, n = 20
+  confidence (Mentoring): M = 50.73, SD = 7.66, n = 20
+  confidence (Standard): M = 45.86, SD = 5.50, n = 20
+  confidence (Workshop): M = 48.73, SD = 5.13, n = 20
+
+Homogeneity of regression slopes, Pillai's trace
+  pretest x program: V = 0.01, F(4, 108) = 0.15, p = 0.962
+    V = 0.011181830439024546 
+    F = 0.15180343103980601 
+    p = 0.96182324430675159 
+
+MANCOVA, Type II, Pillai's trace
+  pretest: V = 0.72, F(2, 55) = 71.59, p < .001
+    V = 0.72247399110277255 
+    F = 71.589811831595625 
+    p = 4.9074002259455549e-16 
+  program: V = 0.44, F(4, 112) = 7.91, p < .001
+    V = 0.44036042101915146 
+    F = 7.90573152586534 
+    p = 1.1926451780948141e-05 

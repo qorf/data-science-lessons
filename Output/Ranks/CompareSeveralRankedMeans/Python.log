@@ -1,0 +1,15 @@
+Data: N = 90
+  East: Mdn = 3.00, IQR = 1.00, n = 30   (Mdn = 3.0, IQR = 1.0)
+  North: Mdn = 4.00, IQR = 1.00, n = 30   (Mdn = 4.0, IQR = 1.0)
+  West: Mdn = 3.00, IQR = 2.00, n = 30   (Mdn = 3.0, IQR = 2.0)
+
+Kruskal-Wallis test (with the tie correction)
+  H(2) = 12.48, p = 0.002, epsilon squared = 0.14
+  H = 12.475114475117937
+  p = 0.0019546243789016478
+  epsilon squared = 0.14016982556312288
+
+Nemenyi's test, chi-squared approximation with the tie correction
+  North and East: difference = 22.07, p = 0.003   (difference = 22.066666666666663, p = 0.003253665575629204)
+  North and West: difference = 16.73, p = 0.037   (difference = 16.733333333333327, p = 0.03711390558709094)
+  East and West: difference = -5.33, p = 0.716   (difference = -5.333333333333336, p = 0.7156248215300554)

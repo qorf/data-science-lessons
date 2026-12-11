@@ -1,0 +1,33 @@
+Data: N = 25 subjects
+  Week1: M = 30.78, SD = 4.40, n = 25
+  Week2: M = 29.90, SD = 4.34, n = 25
+  Week3: M = 27.43, SD = 5.15, n = 25
+  Week4: M = 23.36, SD = 8.41, n = 25
+
+Shapiro-Wilk test of normality, each week
+  Week1: W = 0.95, p = 0.310   (W = 0.9541086601547164, p = 0.30962235082802286)
+  Week2: W = 0.98, p = 0.886   (W = 0.980058217285696, p = 0.8862592584018457)
+  Week3: W = 0.99, p = 0.998   (W = 0.9909849916153047, p = 0.9976715088917045)
+  Week4: W = 0.92, p = 0.056   (W = 0.921855362156182, p = 0.056478529450886855)
+
+Mauchly's test of sphericity
+  W = 0.02, p = 3.01e-18, Greenhouse-Geisser epsilon = 0.37
+  W = 0.017379173199836912
+  p = 3.005027735608412e-18
+  epsilon = 0.3746402899033083
+
+Repeated measures ANOVA
+  F(1.12, 26.97) = 25.87, MSE = 10.67, p < .001, generalized eta squared = 0.20
+  F = 25.868268488509926
+  corrected df = 1.1239208697099248 and 26.974100873038196
+  MSE = 10.665633333333314
+  p corrected = 1.3530297787706184e-05 , uncorrected = 1.8358546045934444e-11
+  generalized eta squared = 0.20303941794204483
+
+Tukey's HSD (first minus second), MSE as above, df = error df x epsilon
+  Week1 and Week2: difference = 0.88, t(26.97) = 0.96, p = 0.775   (difference = 0.8840000000000039, t = 0.9570044272064648, p = 0.7745438025662659)
+  Week1 and Week3: difference = 3.35, t(26.97) = 3.63, p = 0.006   (difference = 3.352000000000004, t = 3.6288222171901126, p = 0.006068288577262826)
+  Week1 and Week4: difference = 7.42, t(26.97) = 8.03, p < .001   (difference = 7.420000000000002, t = 8.032774717049705, p = 7.300661097886518e-08)
+  Week2 and Week3: difference = 2.47, t(26.97) = 2.67, p = 0.058   (difference = 2.468, t = 2.6718177899836477, p = 0.05755442682584877)
+  Week2 and Week4: difference = 6.54, t(26.97) = 7.08, p < .001   (difference = 6.535999999999998, t = 7.07577028984324, p = 7.652818133641048e-07)
+  Week3 and Week4: difference = 4.07, t(26.97) = 4.40, p < .001   (difference = 4.067999999999998, t = 4.403952499859592, p = 0.0008239008136483594)

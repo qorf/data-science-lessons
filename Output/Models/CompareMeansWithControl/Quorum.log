@@ -1,0 +1,16 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+We conducted an analysis of covariance (ANCOVA) with Type II sums of squares using the Quorum programming language (N = 60). Our model had one numerical output (posttest), one categorical input (program) and one control variable (pretest). Thus, our analysis looked at how the adjusted means of posttest compared across the groups with pretest held constant. No data were missing. Before adjustment, posttest had M = 65.92 (SD = 9.84, n = 20) for Mentoring; M = 52.42 (SD = 8.25, n = 20) for Standard; and M = 60.52 (SD = 6.49, n = 20) for Workshop. The covariate pretest had M = 50.01 (SD = 9.91). Before the analysis of covariance, we analyzed the homogeneity of regression slopes, to check that the relationship between pretest and posttest was the same in every group, as the ANCOVA assumes: if it differed, the difference between the groups would depend on the value of pretest, and a single adjusted comparison could mislead. We tested this with the pretest × program interaction. The added terms were not significant, F(2, 54) = 0.03, p = .973, so the regression slopes were treated as equal across groups.
+
+For the ANCOVA itself, the covariate, pretest, was significantly related to posttest, F(1, 56) = 118.74, MSE = 22.50, p < .001, ηp² = .68, 95% CI [.53, .76]. After adjustment for pretest, posttest differed significantly across program, F(2, 56) = 18.96, MSE = 22.50, p < .001, ηp² = .40, 95% CI [.19, .54].
+
+The adjusted means, with pretest held at the mean, were M = 63.79, 95% CI [61.63, 65.96], for Mentoring; M = 54.44, 95% CI [52.28, 56.60], for Standard; and M = 60.63, 95% CI [58.50, 62.75], for Workshop. Pairwise comparisons of the adjusted means with a Bonferroni correction showed that Mentoring was significantly higher than Standard (difference = 9.36, SE = 1.55, t(56) = 6.05, p < .001); Mentoring did not differ significantly from Workshop (difference = 3.17, SE = 1.51, t(56) = 2.09, p = .122); and Standard was significantly lower than Workshop (difference = -6.19, SE = 1.51, t(56) = -4.10, p < .001).
+
+
+===== Quorum: the listener program =====
+Quorum 14.51
+Build Successful
+Slopes check: F = 0.026908333899292276, p = 0.9734635137656233
+program: F = 18.963542707219293, partial eta squared = 0.4037928489646117
+Mentoring, adjusted: 63.79497907512301

@@ -1,0 +1,15 @@
+Data: N = 90 
+  North: Mdn = 4.00, mean rank = 58.43, n = 30   (mean rank 58.433333333333337)
+  East: Mdn = 3.00, mean rank = 36.37, n = 30   (mean rank 36.366666666666667)
+  West: Mdn = 3.00, mean rank = 41.70, n = 30   (mean rank 41.700000000000003)
+
+Kruskal-Wallis H (tie correction) = 12.48   (12.475114475117937)
+S^2 = 637.58   (637.57865168539331)
+
+Conover-Iman test, Bonferroni correction
+  North and East: difference = 22.07, t(87) = 3.61, p = 0.002
+      difference = 22.06666666666667  t = 3.608890979995695  p = 0.0015388245502454025  unadjusted p = 0.00051294151674846752 
+  North and West: difference = 16.73, t(87) = 2.74, p = 0.023
+      difference = 16.733333333333334  t = 2.7366514682142578  p = 0.022572028304539433  unadjusted p = 0.0075240094348464773 
+  East and West: difference = -5.33, t(87) = -0.87, p = 1.000
+      difference = -5.3333333333333357  t = -0.8722395117814371  p = 1  unadjusted p = 0.3854786034028963 

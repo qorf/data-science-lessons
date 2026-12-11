@@ -1,0 +1,26 @@
+Data: N = 100 
+  First, Biology: n = 22 (59.5%)
+  First, Business: n = 8 (21.6%)
+  First, Education: n = 5 (13.5%)
+  First, Engineering: n = 2 (5.4%)
+  Second, Biology: n = 12 (36.4%)
+  Second, Business: n = 9 (27.3%)
+  Second, Education: n = 7 (21.2%)
+  Second, Engineering: n = 5 (15.2%)
+  Third, Biology: n = 4 (13.3%)
+  Third, Business: n = 7 (23.3%)
+  Third, Education: n = 8 (26.7%)
+  Third, Engineering: n = 11 (36.7%)
+
+Chi-squared test of independence (year by major)
+  chi-squared(6, N = 100) = 20.24, p = 0.003, V = 0.32, 95% CI [0.12, 0.42]
+  chi-squared = 20.236745118324063 
+  p = 0.0025130326966561947 
+  V = 0.31809389430107005 
+  95% CI = 0.11711144783276527 to 0.422459322524601 
+  smallest expected count = 5.4000000000000004; cells expecting fewer than 5: 0 of 12
+
+Pairwise chi-squared tests of independence, Bonferroni correction
+  First and Second: chi-squared(3) = 4.40, adjusted p = 0.663   (chi-squared = 4.4048594048594047, p = 0.22093523024548578, adjusted p = 0.66280569073645734)
+  First and Third: chi-squared(3) = 18.93, adjusted p < 0.001   (chi-squared = 18.926532686532688, p = 0.0002831299800955631, adjusted p = 0.00084938994028668931)
+  Second and Third: chi-squared(3) = 6.44, adjusted p = 0.276   (chi-squared = 6.4384090909090919, p = 0.092123402190442322, adjusted p = 0.27637020657132694)

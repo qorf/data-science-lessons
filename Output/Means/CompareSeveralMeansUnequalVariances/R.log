@@ -1,0 +1,24 @@
+Data: N = 77 
+  Large: M = 64.79, SD = 18.75, n = 40
+  Medium: M = 73.68, SD = 9.92, n = 25
+  Small: M = 75.33, SD = 5.68, n = 12
+
+Shapiro-Wilk test of normality, each group
+  Large: W = 0.95, p = 0.072   (W = 0.94931375586808453, p = 0.071818984391604362)
+  Medium: W = 0.98, p = 0.891   (W = 0.98027730357841136, p = 0.89054933731743879)
+  Small: W = 0.80, p = 0.009   (W = 0.79770707281713094, p = 0.0088240860789187692)
+
+Brown-Forsythe test of equal variances (Levene's test, median center)
+  F(2, 74) = 7.77, p = 0.000862   (F = 7.7744100682942729, p = 0.0008617047955081043)
+
+Welch's ANOVA
+  F(2, 45.36) = 4.82, p = 0.013, omega squared = 0.09
+  F = 4.8193519337883126 
+  df2 = 45.359286344999646 
+  p = 0.012651840463353515 
+  omega squared = 0.090250718861762461 
+
+Games-Howell test (first minus second)
+  Small and Medium: difference = 1.65, t(33.70) = 0.64, p = 0.799   (difference = 1.6490000000000009, t = 0.64076298848647872, df = 33.696286139132695, p = 0.79879218642574423)
+  Small and Large: difference = 10.53, t(49.94) = 3.11, p = 0.009   (difference = 10.532499999999999, t = 3.1095026428126995, df = 49.94186937198797, p = 0.0085403380787182348)
+  Medium and Large: difference = 8.88, t(61.66) = 2.49, p = 0.040   (difference = 8.883499999999998, t = 2.4904652024482572, df = 61.661310759885431, p = 0.040430368669050698)

@@ -1,0 +1,4 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+Pairwise comparisons with Student's t-tests with a Bonferroni correction showed that Lecture and Discussion differed significantly (difference = -7.45, t(76) = -2.84, p = .035); Lecture and Project differed significantly (difference = -9.41, t(76) = -3.59, p = .004); Lecture and Online did not differ significantly (difference = 1.77, t(76) = 0.67, p = 1.000); Discussion and Project did not differ significantly (difference = -1.97, t(76) = -0.75, p = 1.000); Discussion and Online differed significantly (difference = 9.22, t(76) = 3.51, p = .005); and Project and Online differed significantly (difference = 11.18, t(76) = 4.26, p < .001).

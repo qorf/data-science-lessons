@@ -1,0 +1,7 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+We conducted a Spearman rank correlation using the Quorum programming language (N = 90). Our model had one numerical output (returns) and one ranked input (rating). No data were missing. Rating had Mdn = 3.00 (IQR = 2.00, n = 90); and returns had Mdn = 2.00 (IQR = 3.00, n = 90).
+
+returns and rating were significantly positively correlated, rs(88) = .68, p < .001, 95% CI [.54, .79].
+

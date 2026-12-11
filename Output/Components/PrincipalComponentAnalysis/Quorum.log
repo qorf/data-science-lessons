@@ -1,0 +1,24 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+We conducted a principal component analysis (PCA) using the Quorum programming language (N = 100). Our model had eight numerical inputs (item1, item2, item3, item4, item5, item6, item7 and item8). No data were missing. Item1 had M = 3.80 (SD = 1.48, n = 100); item2 had M = 3.90 (SD = 1.42, n = 100); item3 had M = 3.86 (SD = 1.50, n = 100); item4 had M = 3.83 (SD = 1.52, n = 100); item5 had M = 3.87 (SD = 1.43, n = 100); item6 had M = 3.81 (SD = 1.56, n = 100); item7 had M = 3.69 (SD = 1.35, n = 100); and item8 had M = 3.71 (SD = 1.37, n = 100). Bartlett's test of sphericity was significant, χ²(28) = 409.39, p < .001, so the variables were correlated enough to summarize with components. The Kaiser-Meyer-Olkin measure of sampling adequacy was .81.
+
+Every component was kept, with an eigenvalue of 3.36 (42.0% of the variance) for component 1; an eigenvalue of 2.52 (31.5% of the variance) for component 2; an eigenvalue of 0.50 (6.3% of the variance) for component 3; an eigenvalue of 0.41 (5.1% of the variance) for component 4; an eigenvalue of 0.36 (4.6% of the variance) for component 5; an eigenvalue of 0.33 (4.2% of the variance) for component 6; an eigenvalue of 0.27 (3.4% of the variance) for component 7; and an eigenvalue of 0.24 (3.0% of the variance) for component 8.
+
+The loadings were then rotated (orthogonal varimax).
+
+
+===== Quorum: the listener program =====
+Quorum 14.51
+Build Successful
+Bartlett's test: chi-squared = 409.3886333666718, p = 2.4034068074702296E-69
+KMO = 0.8092978321642726
+Component 1: eigenvalue 3.3574520222868824, share 0.41968150278586003
+Component 2: eigenvalue 2.5228096371783537, share 0.31535120464729416
+Component 3: eigenvalue 0.5029254734738073, share 0.06286568418422592
+Component 4: eigenvalue 0.40663612868880067, share 0.05082951608610002
+Component 5: eigenvalue 0.36404705199152737, share 0.04550588149894093
+Component 6: eigenvalue 0.33331504124684075, share 0.04166438015585508
+Component 7: eigenvalue 0.274663688384282, share 0.034332961048035196
+Component 8: eigenvalue 0.23815095674950376, share 0.029768869593687953
+Rotation: orthogonal varimax

@@ -1,0 +1,7 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+We conducted a linear mixed model using the Quorum programming language (N = 80). Our model had one numerical output (score), one numerical input (hours) and one categorical random effect (classroom). No data were missing. Before the test, score had M = 66.86 (SD = 8.71, n = 80) for score.
+
+The model was fitted by restricted maximum likelihood (REML), with a random intercept for each of the 8 groups of classroom (80 observations). Compared with the model with only an intercept, the fixed effects improved the fit significantly, χ²(1) = 36.18, p < .001. The fixed effects were B = 59.71, SE = 2.26, 95% CI [55.29, 64.13], z = 26.48, p < .001, for Intercept; and B = 1.40, SE = 0.21, 95% CI [0.99, 1.81], z = 6.69, p < .001, for hours. The variance of the intercepts was 29.14 and of the residuals 24.23, an intraclass correlation of .55. AIC = 506.66, BIC = 516.19.
+

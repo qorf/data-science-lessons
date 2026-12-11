@@ -1,0 +1,10 @@
+Data: N = 60
+  Classroom: n = 20
+  Immersion: n = 20
+  Online: n = 20
+
+Box's M test of equal covariance matrices across program
+  M = 16.67, chi-squared(12) = 15.40, p = 0.220
+  M = 16.67160165432881
+  chi-squared = 15.404169949613756
+  p = 0.22007403703611103

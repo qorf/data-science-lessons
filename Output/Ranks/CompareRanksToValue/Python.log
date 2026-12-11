@@ -1,0 +1,10 @@
+Data: N = 90
+  rating: Mdn = 3.00, IQR = 2.00, n = 90   (Mdn = 3.0, IQR = 2.0)
+
+One-sample Wilcoxon signed-rank test against 3
+  z = 0.56, p = 0.577, r = 0.07; 33 values equal to 3 left out, n = 57
+  positive rank sum = 895.0 , negative rank sum = 758.0
+  z = 0.557909104507405
+  p = 0.5769064541478033
+  r = 0.07389686612212411
+  p from scipy.stats.wilcoxon(correction=True, method='approx'), for comparison = 0.5769064541478032

@@ -1,0 +1,4 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+Pairwise comparisons with Wilcoxon signed-rank tests with a Bonferroni correction showed that Week1 and Week2 differed significantly (z = 3.06, p = .013, r = .62); Week1 and Week3 differed significantly (z = 3.90, p < .001, r = .78); Week1 and Week4 differed significantly (z = 4.20, p < .001, r = .84); Week2 and Week3 differed significantly (z = 3.56, p = .002, r = .73); Week2 and Week4 differed significantly (z = 4.09, p < .001, r = .82); and Week3 and Week4 differed significantly (z = 3.99, p < .001, r = .81).

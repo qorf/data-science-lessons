@@ -1,0 +1,7 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+We conducted a multiple linear regression using the Quorum programming language (N = 60). Our model had one numerical output (exam) and three numerical inputs (hours, sleep and practiceTests). No data were missing. Hours had M = 10.66 (SD = 4.91, n = 60); sleep had M = 7.11 (SD = 0.94, n = 60); practiceTests had M = 3.12 (SD = 1.60, n = 60); and exam had M = 80.07 (SD = 10.60, n = 60).
+
+Together, hours, sleep and practiceTests significantly predicted exam, F(3, 56) = 25.67, p < .001, R² = .58, 95% CI [.38, .68], adjusted R² = .56. The coefficients were B = 1.52, SE = 0.19, 95% CI [1.14, 1.90], t(56) = 8.08, p < .001, for hours; B = 2.37, SE = 0.98, 95% CI [0.41, 4.34], t(56) = 2.42, p = .019, for sleep; and B = 0.84, SE = 0.58, 95% CI [-0.33, 2.00], t(56) = 1.44, p = .156, for practiceTests.
+

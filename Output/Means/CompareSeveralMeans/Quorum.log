@@ -1,0 +1,9 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+We conducted a one-way analysis of variance (ANOVA) using the Quorum programming language (N = 80). Our model had one numerical output (score) and one categorical input (method). Because method had more than two groups and equal variances were assumed (the default for more than two groups), the means were compared with a one-way ANOVA. No data were missing. Before the test, score had M = 77.80 (SD = 7.51, n = 20) for Discussion; M = 70.35 (SD = 10.13, n = 20) for Lecture; M = 68.58 (SD = 5.87, n = 20) for Online; and M = 79.77 (SD = 9.07, n = 20) for Project. Shapiro-Wilk tests of normality gave W = .88, p = .015, for Discussion; W = .93, p = .169, for Lecture; W = .88, p = .016, for Online; and W = .97, p = .732, for Project. The distribution differed significantly from normal for Discussion and Online. The Brown-Forsythe test found that the variances differed significantly across the groups, F(3, 76) = 3.18, p = .029.
+
+The effect of method on score was significant, F(3, 76) = 8.73, MSE = 68.93, p < .001, η² = .26, 95% CI [.08, .38].
+
+Pairwise comparisons with Tukey's HSD showed that Lecture and Discussion differed significantly (difference = -7.45, t(76) = -2.84, p = .029); Lecture and Project differed significantly (difference = -9.41, t(76) = -3.59, p = .003); Lecture and Online did not differ significantly (difference = 1.77, t(76) = 0.67, p = .907); Discussion and Project did not differ significantly (difference = -1.97, t(76) = -0.75, p = .877); Discussion and Online differed significantly (difference = 9.22, t(76) = 3.51, p = .004); and Project and Online differed significantly (difference = 11.18, t(76) = 4.26, p < .001).
+

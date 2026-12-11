@@ -1,0 +1,14 @@
+Data: N = 90
+  North: Mdn = 4.00, mean rank = 58.43, n = 30   (mean rank 58.43333333333333)
+  East: Mdn = 3.00, mean rank = 36.37, n = 30   (mean rank 36.36666666666667)
+  West: Mdn = 3.00, mean rank = 41.70, n = 30   (mean rank 41.7)
+
+Tie correction C = 0.9342   (0.9341811746306128)
+
+Nemenyi's test (chi-squared form, tie correction)
+  North and East: difference = 22.07, p = 0.003
+      difference = 22.066666666666663  chi-squared = 11.455946097565988  p = 0.003253665575629204
+  North and West: difference = 16.73, p = 0.037
+      difference = 16.733333333333327  chi-squared = 6.587527131851247  p = 0.037113905587090976
+  East and West: difference = -5.33, p = 0.716
+      difference = -5.333333333333336  chi-squared = 0.6691984832597585  p = 0.7156248215300554

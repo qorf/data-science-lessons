@@ -1,0 +1,38 @@
+Data: N = 100
+  item1: M = 3.80, SD = 1.48, n = 100   (M = 3.8, SD = 1.4770978917519928)
+  item2: M = 3.90, SD = 1.42, n = 100   (M = 3.9, SD = 1.4248870236980302)
+  item3: M = 3.86, SD = 1.50, n = 100   (M = 3.86, SD = 1.5043371640128762)
+  item4: M = 3.83, SD = 1.52, n = 100   (M = 3.83, SD = 1.5179398585390047)
+  item5: M = 3.87, SD = 1.43, n = 100   (M = 3.87, SD = 1.4259853938362563)
+  item6: M = 3.81, SD = 1.56, n = 100   (M = 3.81, SD = 1.5615001851690022)
+  item7: M = 3.69, SD = 1.35, n = 100   (M = 3.69, SD = 1.3535960336164634)
+  item8: M = 3.71, SD = 1.37, n = 100   (M = 3.71, SD = 1.3654835973183475)
+
+Bartlett's test of sphericity
+  chi-squared(28) = 409.39, p < .001   (chi-squared = 409.38863336667276, p = 2.4034068074691316e-69)
+
+Kaiser-Meyer-Olkin measure of sampling adequacy
+  KMO = 0.81   (KMO = 0.8092978321642723)
+
+Principal component analysis (correlation matrix)
+  components with eigenvalue above 1: 2 ; Quorum keeps all 8
+  component 1: eigenvalue = 3.36 (42.0% of the variance)   (eigenvalue = 3.3574520222868864, share = 0.4196815027858608)
+  component 2: eigenvalue = 2.52 (31.5% of the variance)   (eigenvalue = 2.5228096371783555, share = 0.31535120464729444)
+  component 3: eigenvalue = 0.50 (6.3% of the variance)   (eigenvalue = 0.5029254734738063, share = 0.06286568418422579)
+  component 4: eigenvalue = 0.41 (5.1% of the variance)   (eigenvalue = 0.40663612868880056, share = 0.05082951608610007)
+  component 5: eigenvalue = 0.36 (4.6% of the variance)   (eigenvalue = 0.3640470519915278, share = 0.04550588149894098)
+  component 6: eigenvalue = 0.33 (4.2% of the variance)   (eigenvalue = 0.33331504124684014, share = 0.04166438015585502)
+  component 7: eigenvalue = 0.27 (3.4% of the variance)   (eigenvalue = 0.27466368838428185, share = 0.03433296104803523)
+  component 8: eigenvalue = 0.24 (3.0% of the variance)   (eigenvalue = 0.23815095674950185, share = 0.02976886959368773)
+
+Orthogonal varimax rotation of all 8 components (not printed by Quorum's summary)
+           RC1    RC2    RC3    RC4    RC5    RC6    RC7    RC8
+  item1   0.26  -0.07  -0.09  -0.02   0.86   0.28  -0.04   0.31
+  item2   0.89   0.01  -0.07   0.01   0.24   0.28   0.02   0.27
+  item3   0.31   0.03  -0.08  -0.06   0.28   0.86  -0.05   0.27
+  item4   0.31  -0.04  -0.01  -0.01   0.33   0.28  -0.03   0.85
+  item5  -0.08   0.25   0.88   0.28  -0.08  -0.07   0.25  -0.01
+  item6   0.02   0.32   0.27   0.29  -0.04  -0.05   0.86  -0.03
+  item7   0.01   0.88   0.25   0.27  -0.06   0.03   0.30  -0.03
+  item8   0.01   0.27   0.28   0.88  -0.01  -0.06   0.27  -0.01
+  sums of squared loadings: 1.0522622571310045 1.0173944048458967 1.010628810937753 1.0085083827326242 0.9950501605905332 0.9871884933910345 0.9659510985798887 0.9630163917912699

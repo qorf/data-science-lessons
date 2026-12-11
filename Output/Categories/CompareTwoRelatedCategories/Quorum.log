@@ -1,0 +1,7 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+We conducted a McNemar's test using the Quorum programming language (N = 50 subjects). Our model had one categorical output (result) and one repeated input (time), with each person measured repeatedly. Because each person was measured twice and the output had two categories, the measurements were compared with McNemar's test. No data were missing. The counts of result were Fail, n = 18 (36.0%) in After; Pass, n = 32 (64.0%) in After; Fail, n = 32 (64.0%) in Before; and Pass, n = 18 (36.0%) in Before.
+
+The categories of result changed significantly across the measurements, χ²(1) = 9.80, p = .002.
+

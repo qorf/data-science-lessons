@@ -1,0 +1,4 @@
+Data: N = 40, M = 7.45, SD = 0.92
+
+Shapiro-Wilk test of normality, hours
+  W = 0.96, p = 0.215   (W = 0.96317412085920784, p = 0.21473262716191463)

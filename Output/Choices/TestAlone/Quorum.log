@@ -1,0 +1,7 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+We conducted a one-way analysis of variance (ANOVA) using the Quorum programming language (N = 80). Our model had one numerical output (score) and one categorical input (method). Because method had more than two groups and equal variances were assumed (the default for more than two groups), the means were compared with a one-way ANOVA. No data were missing. Before the test, score had M = 77.80 (SD = 7.51, n = 20) for Discussion; M = 70.35 (SD = 10.13, n = 20) for Lecture; M = 68.58 (SD = 5.87, n = 20) for Online; and M = 79.77 (SD = 9.07, n = 20) for Project.
+
+The effect of method on score was significant, F(3, 76) = 8.73, MSE = 68.93, p < .001, η² = .26, 95% CI [.08, .38].
+

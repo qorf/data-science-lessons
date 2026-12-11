@@ -1,0 +1,5 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+No test: Mixing categorical inputs with numerical or ranked ones needs the categories turned into numbers (encoding), which isn't here yet.
+Mixing categorical inputs with numerical or ranked ones needs the categories turned into numbers (encoding), which isn't here yet.

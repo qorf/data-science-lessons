@@ -1,0 +1,40 @@
+Data: N = 100 rows, 25 people
+  Week1: rank sum = 86.50
+  Week2: rank sum = 74.00
+  Week3: rank sum = 53.00
+  Week4: rank sum = 36.50
+
+  A = 748.5
+  Friedman statistic (tie-corrected) = 35.81781376518219   scipy friedmanchisquare: 35.81781376518222
+
+Conover-Iman test for related samples, Bonferroni correction (standard error = 6.693695209341067 )
+  Week1 and Week2: difference = 12.50, t(72) = 1.87, p = .395
+    difference = 12.5
+    t = 1.8674289176710976
+    p (unadjusted) = 0.06591217171913286
+    p (Bonferroni) = 0.39547303031479714
+  Week1 and Week3: difference = 33.50, t(72) = 5.00, p < .001
+    difference = 33.5
+    t = 5.004709499358541
+    p (unadjusted) = 3.827882497337522e-06
+    p (Bonferroni) = 2.2967294984025134e-05
+  Week1 and Week4: difference = 50.00, t(72) = 7.47, p < .001
+    difference = 50.0
+    t = 7.469715670684391
+    p (unadjusted) = 1.4918099114361073e-10
+    p (Bonferroni) = 8.950859468616644e-10
+  Week2 and Week3: difference = 21.00, t(72) = 3.14, p = .015
+    difference = 21.0
+    t = 3.137280581687444
+    p (unadjusted) = 0.002470562087275538
+    p (Bonferroni) = 0.014823372523653226
+  Week2 and Week4: difference = 37.50, t(72) = 5.60, p < .001
+    difference = 37.5
+    t = 5.602286753013293
+    p (unadjusted) = 3.643017069722494e-07
+    p (Bonferroni) = 2.185810241833496e-06
+  Week3 and Week4: difference = 16.50, t(72) = 2.47, p = .097
+    difference = 16.5
+    t = 2.465006171325849
+    p (unadjusted) = 0.016087039721575446
+    p (Bonferroni) = 0.09652223832945267

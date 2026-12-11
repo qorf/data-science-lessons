@@ -1,0 +1,7 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+We conducted a Student's t-test using the Quorum programming language (N = 60). Our model had one numerical output (score) and one categorical input (tutoring). Because tutoring had two groups and equal variances were assumed (AssumeEqualVariances), the two means were compared with Student's t-test. No data were missing. Before the test, score had M = 79.02 (SD = 6.95, n = 30) for Tutored; and M = 71.62 (SD = 7.80, n = 30) for Untutored. Shapiro-Wilk tests of normality gave W = .96, p = .232, for Tutored; and W = .99, p = .998, for Untutored. No group differed significantly from a normal distribution. The Brown-Forsythe test found that the variances did not differ significantly across the groups, F(1, 58) = 0.05, p = .816.
+
+The mean of score was significantly higher for Tutored (M = 79.02) than for Untutored (M = 71.62), t(58) = 3.88, p < .001, mean difference = 7.41, 95% CI [3.59, 11.22], d = 1.00, 95% CI [0.46, 1.54].
+

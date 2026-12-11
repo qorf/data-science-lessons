@@ -1,0 +1,34 @@
+Data: N = 30 subjects
+  score (Coached, Session1): M = 58.45, SD = 5.23, n = 15
+  score (Coached, Session2): M = 63.78, SD = 5.44, n = 15
+  score (Coached, Session3): M = 70.43, SD = 5.20, n = 15
+  score (SelfTaught, Session1): M = 56.05, SD = 4.93, n = 15
+  score (SelfTaught, Session2): M = 57.88, SD = 5.86, n = 15
+  score (SelfTaught, Session3): M = 61.01, SD = 5.48, n = 15
+
+Repeated measures ANCOVA, Type II
+  experience: F(1, 27) = 1.35, MSE = 70.39, p = 0.255, generalized eta squared = 0.04
+    F = 1.3518313584844404
+    MSE = 70.39300711942974
+    p = 0.2551320803617553
+    generalized eta squared = 0.03948672051142706
+  group: F(1, 27) = 10.14, MSE = 70.39, p = 0.004, generalized eta squared = 0.24
+    F = 10.135998055682656
+    MSE = 70.39300711942974
+    p = 0.0036452199890087186
+    generalized eta squared = 0.23561537933632107
+  session: F(2, 54) = 70.61, MSE = 7.67, p < .001, generalized eta squared = 0.32
+    F = 70.60657792890267
+    MSE = 7.669261833912953
+    p = 8.528767790482097e-16
+    generalized eta squared = 0.31874035165863446
+  experience:session: F(2, 54) = 0.56, MSE = 7.67, p = 0.574, generalized eta squared = 0.00
+    F = 0.5613661276559795
+    MSE = 7.669261833912953
+    p = 0.5737221841686836
+    generalized eta squared = 0.0037060639531528027
+  group:session: F(2, 54) = 12.30, MSE = 7.67, p < .001, generalized eta squared = 0.08
+    F = 12.302182084613381
+    MSE = 7.669261833912953
+    p = 3.95887437836618e-05
+    generalized eta squared = 0.07537494793397287

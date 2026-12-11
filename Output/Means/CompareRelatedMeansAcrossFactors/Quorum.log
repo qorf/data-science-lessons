@@ -1,0 +1,9 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+We conducted a factorial repeated measures analysis of variance (ANOVA) using the Quorum programming language (N = 20 subjects). Our model had one numerical output (errors) and two repeated inputs (task and lighting), with each person measured repeatedly. Because each person was measured at every combination of task and lighting, every within-subjects effect and interaction was tested in a repeated measures ANOVA. No data were missing. Before the test, errors had M = 10.88 (SD = 2.70, n = 20) for Reading, Bright; M = 12.24 (SD = 2.85, n = 20) for Reading, Dim; M = 12.15 (SD = 2.14, n = 20) for Typing, Bright; and M = 17.45 (SD = 2.10, n = 20) for Typing, Dim.
+
+The effect of task on errors was significant, F(1, 19) = 62.97, MSE = 3.34, p < .001, ηG² = .31. The effect of lighting on errors was significant, F(1, 19) = 59.73, MSE = 3.73, p < .001, ηG² = .32. The task × lighting interaction was significant, F(1, 19) = 37.31, MSE = 2.09, p < .001, ηG² = .14.
+
+Pairwise comparisons with Tukey's HSD showed that Reading and Typing differed significantly (difference = -3.24, t(19) = -7.94, p < .001); Dim and Bright differed significantly (difference = 3.34, t(19) = 7.73, p < .001); Reading.Dim and Reading.Bright differed significantly (difference = 1.37, t(19) = 2.99, p = .035); Reading.Dim and Typing.Dim differed significantly (difference = -5.21, t(19) = -11.42, p < .001); Reading.Dim and Typing.Bright did not differ significantly (difference = 0.10, t(19) = 0.21, p = .997); Reading.Bright and Typing.Dim differed significantly (difference = -6.58, t(19) = -14.41, p < .001); Reading.Bright and Typing.Bright did not differ significantly (difference = -1.27, t(19) = -2.78, p = .053); and Typing.Dim and Typing.Bright differed significantly (difference = 5.31, t(19) = 11.63, p < .001).
+

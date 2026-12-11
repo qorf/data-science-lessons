@@ -1,0 +1,7 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+We conducted a McNemar-Bowker test of symmetry using the Quorum programming language (N = 50 subjects). Our model had one categorical output (confidence) and one repeated input (time), with each person measured repeatedly. Because each person was measured twice and the output had more than two categories, the measurements were compared with the McNemar-Bowker test. No data were missing. The counts of confidence were High, n = 19 (38.0%) in After; Low, n = 17 (34.0%) in After; Medium, n = 14 (28.0%) in After; High, n = 10 (20.0%) in Before; Low, n = 22 (44.0%) in Before; and Medium, n = 18 (36.0%) in Before.
+
+The categories of confidence changed significantly across the measurements, χ²(3) = 9.00, p = .029.
+

@@ -1,0 +1,12 @@
+Data: N = 100 
+  Biology: n = 38 (38.0%)
+  Business: n = 24 (24.0%)
+  Education: n = 20 (20.0%)
+  Engineering: n = 18 (18.0%)
+
+Chi-squared goodness-of-fit test (equal frequencies)
+  chi-squared(3, N = 100) = 9.76, p = 0.021, w = 0.31, 95% CI [0.04, 0.48]
+  chi-squared = 9.7599999999999998 
+  p = 0.020720356060552707 
+  w = 0.31240998703626616 
+  95% CI = 0.036692855394535061 to 0.48253285701496235 

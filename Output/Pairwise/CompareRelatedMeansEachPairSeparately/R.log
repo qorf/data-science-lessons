@@ -1,0 +1,37 @@
+Data: N = 100 rows, 25 people
+  Week1: M = 30.78, SD = 4.40
+  Week2: M = 29.90, SD = 4.34
+  Week3: M = 27.43, SD = 5.15
+  Week4: M = 23.36, SD = 8.41
+
+Pairwise paired t-tests, Bonferroni correction
+  Week1 and Week2: difference = 0.88, t(24) = 3.73, p = .006
+    difference = 0.88400000000000079 
+    t = 3.7348260247223064 
+    p (unadjusted) = 0.0010268292294410813 
+    p (Bonferroni) = 0.0061609753766464874 
+  Week1 and Week3: difference = 3.35, t(24) = 5.43, p < .001
+    difference = 3.3520000000000008 
+    t = 5.43120559777193 
+    p (unadjusted) = 1.4006897470457938e-05 
+    p (Bonferroni) = 8.4041384822747633e-05 
+  Week1 and Week4: difference = 7.42, t(24) = 5.37, p < .001
+    difference = 7.4199999999999999 
+    t = 5.3707516250786247 
+    p (unadjusted) = 1.6303156162076698e-05 
+    p (Bonferroni) = 9.7818936972460181e-05 
+  Week2 and Week3: difference = 2.47, t(24) = 4.70, p < .001
+    difference = 2.468 
+    t = 4.6969862913351355 
+    p (unadjusted) = 8.9730057241738649e-05 
+    p (Bonferroni) = 0.00053838034345043192 
+  Week2 and Week4: difference = 6.54, t(24) = 4.98, p < .001
+    difference = 6.5359999999999996 
+    t = 4.9790295595164809 
+    p (unadjusted) = 4.3837817853165075e-05 
+    p (Bonferroni) = 0.00026302690711899046 
+  Week3 and Week4: difference = 4.07, t(24) = 4.62, p < .001
+    difference = 4.0679999999999996 
+    t = 4.6221582920487707 
+    p (unadjusted) = 0.00010854249981259251 
+    p (Bonferroni) = 0.00065125499887555506 

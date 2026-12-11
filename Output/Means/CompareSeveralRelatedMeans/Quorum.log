@@ -1,0 +1,22 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+We conducted a one-way repeated measures analysis of variance (ANOVA) using the Quorum programming language (N = 25 subjects). Our model had one numerical output (recall) and one repeated input (week), with each person measured repeatedly. Because each person was measured at every level of week, which had more than two levels, the measurements were compared with a one-way repeated measures ANOVA. No data were missing. Before the test, recall had M = 30.78 (SD = 4.40, n = 25) for Week1; M = 29.90 (SD = 4.34, n = 25) for Week2; M = 27.43 (SD = 5.15, n = 25) for Week3; and M = 23.36 (SD = 8.41, n = 25) for Week4. Shapiro-Wilk tests of normality gave W = .95, p = .310, for Week1; W = .98, p = .886, for Week2; W = .99, p = .998, for Week3; and W = .92, p = .056, for Week4. No group differed significantly from a normal distribution.
+
+Mauchly's test indicated that sphericity was violated for week, W = .02, p < .001, so its degrees of freedom were corrected with the Greenhouse-Geisser estimate (ε = .37). The effect of week on recall was significant, F(1.12, 26.97) = 25.87, MSE = 10.67, p < .001, ηG² = .20.
+
+Pairwise comparisons with Tukey's HSD showed that Week1 and Week2 did not differ significantly (difference = 0.88, t(26.97) = 0.96, p = .775); Week1 and Week3 differed significantly (difference = 3.35, t(26.97) = 3.63, p = .006); Week1 and Week4 differed significantly (difference = 7.42, t(26.97) = 8.03, p < .001); Week2 and Week3 did not differ significantly (difference = 2.47, t(26.97) = 2.67, p = .058); Week2 and Week4 differed significantly (difference = 6.54, t(26.97) = 7.08, p < .001); and Week3 and Week4 differed significantly (difference = 4.07, t(26.97) = 4.40, p < .001).
+
+
+===== Quorum: the listener program =====
+Quorum 14.51
+Build Successful
+Mauchly's W = 0.017379173199836853, p = 3.0050277356082825E-18
+Greenhouse-Geisser epsilon = 0.3746402899033083
+p uncorrected = 1.8358546045935604E-11, corrected = 1.3530297787706551E-5
+Week1 and Week2: adjusted p = 0.7745438025673578
+Week1 and Week3: adjusted p = 0.00606828857731101
+Week1 and Week4: adjusted p = 7.300662197007313E-8
+Week2 and Week3: adjusted p = 0.05755442682808576
+Week2 and Week4: adjusted p = 7.652818234671344E-7
+Week3 and Week4: adjusted p = 8.239008136553538E-4

@@ -1,0 +1,11 @@
+Data: N = 90
+  Kruskal-Wallis H = 12.475114475117937
+  S^2 = 637.5786516853933
+
+Conover-Iman test with a Bonferroni correction
+  North and East: difference = 22.07, t(87) = 3.61, p = 0.002
+    difference = 22.066666666666663  t = 3.6088909799956936  p = 0.0015388245502454111
+  North and West: difference = 16.73, t(87) = 2.74, p = 0.023
+    difference = 16.733333333333327  t = 2.7366514682142564  p = 0.022572028304539575
+  East and West: difference = -5.33, t(87) = -0.87, p = 1.000
+    difference = -5.333333333333336  t = -0.8722395117814371  p = 1.0

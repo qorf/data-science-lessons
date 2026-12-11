@@ -1,0 +1,7 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+We conducted a one-sample t-test using the Quorum programming language (N = 40). Our model had one numerical output (hours). With no groups to compare, the mean was compared with 8.00, the design's comparison value. No data were missing. Hours had M = 7.45 (SD = 0.92, n = 40). A Shapiro-Wilk test found that hours did not differ significantly from a normal distribution, W = .96, p = .215.
+
+The mean of hours (M = 7.45) was significantly lower than 8.00, t(39) = 3.78, p < .001, mean difference = 0.55, 95% CI [0.25, 0.84], d = 0.60, 95% CI [0.26, 0.93].
+

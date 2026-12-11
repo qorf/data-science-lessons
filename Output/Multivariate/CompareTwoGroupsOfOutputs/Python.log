@@ -1,0 +1,19 @@
+Data: N = 60
+  reading (Evening): M = 70.09, SD = 6.53, n = 30
+  reading (Morning): M = 73.38, SD = 7.90, n = 30
+  writing (Evening): M = 67.41, SD = 5.81, n = 30
+  writing (Morning): M = 69.52, SD = 7.52, n = 30
+  speaking (Evening): M = 66.38, SD = 8.50, n = 30
+  speaking (Morning): M = 68.46, SD = 5.55, n = 30
+
+Box's M test of equal covariance matrices across track
+  M = 9.07, chi-squared(6) = 8.56, p = 0.200
+  M = 9.068492868283329
+  chi-squared = 8.560344561008833
+  p = 0.19985512435067257
+
+One-way MANOVA by track, Pillai's trace
+  V = 0.05, F(3, 56) = 1.06, p = 0.372
+  V = 0.0539007376149985
+  F = 1.063468858024753
+  p = 0.37198211370126

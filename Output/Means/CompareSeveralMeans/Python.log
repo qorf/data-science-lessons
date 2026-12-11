@@ -1,0 +1,30 @@
+Data: N = 80
+  Discussion: M = 77.80, SD = 7.51, n = 20
+  Lecture: M = 70.35, SD = 10.13, n = 20
+  Online: M = 68.58, SD = 5.87, n = 20
+  Project: M = 79.77, SD = 9.07, n = 20
+
+Shapiro-Wilk test of normality, each group
+  Discussion: W = 0.88, p = 0.015   (W = 0.8754672730562159, p = 0.014678917481681215)
+  Lecture: W = 0.93, p = 0.169   (W = 0.9320656222277538, p = 0.16920607546460292)
+  Online: W = 0.88, p = 0.016   (W = 0.8779942023814921, p = 0.016285427721679263)
+  Project: W = 0.97, p = 0.732   (W = 0.9689121318336583, p = 0.7317526604517988)
+
+Brown-Forsythe test of equal variances (Levene's test, median center)
+  F(3, 76) = 3.18, p = 0.029   (F = 3.183844854483676, p = 0.028560818871195673)
+
+One-way ANOVA
+  F(3, 76) = 8.73, MSE = 68.93, p = 4.76e-05, eta squared = 0.26, 95% CI [0.08, 0.38]
+  F = 8.734429753504294
+  MSE = 68.93246710526316
+  p = 4.760306892894377e-05
+  eta squared = 0.2563840112202411
+  95% CI = 0.08380337898283877 to 0.3841410033391478
+
+Tukey's HSD (first minus second)
+  Lecture and Discussion: difference = -7.45, t(76) = -2.84, p = 0.029   (difference = -7.450000000000017, t = -2.837555479975091, p = 0.029125617123112346)
+  Lecture and Project: difference = -9.42, t(76) = -3.59, p = 0.003   (difference = -9.415000000000006, t = -3.5859845428141526, p = 0.003250032975069428)
+  Lecture and Online: difference = 1.77, t(76) = 0.67, p = 0.907   (difference = 1.769999999999996, t = 0.6741574764504548, p = 0.9065545540618082)
+  Discussion and Project: difference = -1.96, t(76) = -0.75, p = 0.877   (difference = -1.9649999999999892, t = -0.7484290628390617, p = 0.877059175692722)
+  Discussion and Online: difference = 9.22, t(76) = 3.51, p = 0.004   (difference = 9.220000000000013, t = 3.5117129564255456, p = 0.004110791061654462)
+  Project and Online: difference = 11.19, t(76) = 4.26, p = 0.000   (difference = 11.185000000000002, t = 4.260142019264607, p = 0.00033218542414237273)

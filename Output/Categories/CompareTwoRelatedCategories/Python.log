@@ -1,0 +1,12 @@
+Data: N = 50 subjects
+  After, Fail: n = 18 (36.0%)
+  After, Pass: n = 32 (64.0%)
+  Before, Fail: n = 32 (64.0%)
+  Before, Pass: n = 18 (36.0%)
+
+Before (rows) by After (columns), categories ['Fail', 'Pass']
+[[15 17]
+ [ 3 15]]
+
+McNemar's test, no continuity correction
+  chi-squared(1) = 9.80, p = 0.002   (chi-squared = 9.8, p = 0.0017451186995289035)

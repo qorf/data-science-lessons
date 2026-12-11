@@ -7,6 +7,10 @@ rem     run.bat Means                   one family
 rem     run.bat Means\CompareTwoMeans Ranks
 rem                                     chosen families and lessons
 rem
+rem The output goes to files, not the screen: Output\<Family>\<Lesson>\ gets
+rem Quorum.log, R.log and Python.log for each lesson run. The screen shows one
+rem line a lesson, as it finishes, saying how each tool went.
+rem
 rem Each Quorum build takes about a minute, so every lesson takes an hour or
 rem more. The settings in a lesson's run.bat (QUORUM, QUORUM_LIBRARY, QUORUM_JAR,
 rem RSCRIPT, PYTHON and others) pass through to it. A lesson that fails is
@@ -33,7 +37,7 @@ for /d %%A in (Lessons\*) do call :family "%%A"
 
 :done
 echo.
-echo Done.
+echo Done. The logs are in Output\.
 if not defined KEEPPAUSE pause
 endlocal
 goto :eof
@@ -61,9 +65,11 @@ call :lesson "%~1"
 goto :eof
 
 :lesson
-echo.
-echo ################ %~1 ################
+set "LESSON=%~1"
+set "LESSON=%LESSON:~8%"
+<nul set /p "=%LESSON%: "
+if exist "Output\%LESSON%\" rmdir /s /q "Output\%LESSON%"
+set "LOG_DIR=%TOP%\Output\%LESSON%"
 call "%TOP%\%~1\run.bat"
-if errorlevel 1 echo (%~1\run.bat stopped with an error)
 cd /d "%TOP%"
 goto :eof

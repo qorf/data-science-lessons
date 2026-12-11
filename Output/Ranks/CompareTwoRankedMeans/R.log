@@ -1,0 +1,11 @@
+Data: N = 60 
+  Tutored: Mdn = 78.45, IQR = 10.57, n = 30   (Mdn = 78.449999999999989, IQR = 10.574999999999989)
+  Untutored: Mdn = 71.65, IQR = 10.28, n = 30   (Mdn = 71.650000000000006, IQR = 10.275000000000006)
+
+Mann-Whitney U test (Tutored and Untutored)
+  U = 220.50, p < .001, r = 0.44
+  U = 220.5 
+  z = -3.3858215796638929 
+  p = 0.0007096550725038971 
+  r = 0.43710768637559816 
+  p from wilcox.test(exact = FALSE, correct = TRUE), for comparison = 0.0007096550725038675 

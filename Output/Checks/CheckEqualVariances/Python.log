@@ -1,0 +1,7 @@
+Data: N = 77
+  Large: M = 64.79, SD = 18.75, n = 40
+  Medium: M = 73.68, SD = 9.92, n = 25
+  Small: M = 75.33, SD = 5.68, n = 12
+
+Brown-Forsythe test of equal variances (center: median)
+  F(2, 74) = 7.77, p = 0.000862   (F = 7.7744100682942685, p = 0.0008617047955081044)

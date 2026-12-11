@@ -1,0 +1,35 @@
+Data: N = 25 subjects
+  Week1: M = 30.78, SD = 4.40, n = 25
+  Week2: M = 29.90, SD = 4.34, n = 25
+  Week3: M = 27.43, SD = 5.15, n = 25
+  Week4: M = 23.36, SD = 8.41, n = 25
+
+Shapiro-Wilk test of normality, each week
+  Week1: W = 0.95, p = 0.310   (W = 0.95410866015471629, p = 0.30962235082802059)
+  Week2: W = 0.98, p = 0.886   (W = 0.98005821728569553, p = 0.88625925840183772)
+  Week3: W = 0.99, p = 0.998   (W = 0.99098499161530518, p = 0.99767150889170531)
+  Week4: W = 0.92, p = 0.056   (W = 0.92185536215618191, p = 0.056478529450886751)
+
+Mauchly's test of sphericity
+  W = 0.02, p = 3.01e-18, Greenhouse-Geisser epsilon = 0.37
+  W = 0.017379173199836933 
+  p = 3.0050277356084778e-18 
+  epsilon = 0.37464028990330828 
+  (base R's mauchly.test: W = 0.017379173199837093 , p = 3.0189123150075003e-18 )
+
+Repeated measures ANOVA
+  F(1.12, 26.97) = 25.87, MSE = 10.67, p < .001, generalized eta squared = 0.20
+  F = 25.868268488509926 
+  corrected df = 1.1239208697099248 and 26.974100873038196 
+  MSE = 10.665633333333314 
+  p corrected = 1.3530297787706211e-05 , uncorrected = 1.8358546045934363e-11 
+  (base R's anova, test = "Spherical": F = 25.868268488509727 , G-G p = 1.3530297787706924e-05 )
+  generalized eta squared = 0.20303941794204486 
+
+Tukey's HSD (first minus second), MSE as above, df = error df x epsilon
+  Week1 and Week2: difference = 0.88, t(26.97) = 0.96, p = 0.775   (difference = 0.88400000000000389, t = 0.95700442720646484, p = 0.77454380256737054)
+  Week1 and Week3: difference = 3.35, t(26.97) = 3.63, p = 0.006   (difference = 3.3520000000000039, t = 3.6288222171901126, p = 0.0060682885770477757)
+  Week1 and Week4: difference = 7.42, t(26.97) = 8.03, p < .001   (difference = 7.4200000000000017, t = 8.0327747170497048, p = 7.3006807488340542e-08)
+  Week2 and Week3: difference = 2.47, t(26.97) = 2.67, p = 0.058   (difference = 2.468, t = 2.6718177899836477, p = 0.05755442682828904)
+  Week2 and Week4: difference = 6.54, t(26.97) = 7.08, p < .001   (difference = 6.5359999999999978, t = 7.0757702898432404, p = 7.6528112702423101e-07)
+  Week3 and Week4: difference = 4.07, t(26.97) = 4.40, p < .001   (difference = 4.0679999999999978, t = 4.4039524998595923, p = 0.00082390081346583877)

@@ -47,3 +47,6 @@ venv/
 .vscode/
 *.swp
 *~
+
+# The run logs in Output/ are kept, for reviewers
+!Output/**/*.log

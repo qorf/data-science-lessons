@@ -1,0 +1,7 @@
+(built with the installed Quorum: /Library/Quorum/bin/quorum)
+Quorum 14.51
+Build Successful
+We conducted a Mann-Whitney U test using the Quorum programming language (N = 60). Our model had one numerical output (score) and one categorical input (tutoring). Because the test was set to compare ranks (Nonparametric) and tutoring had two groups, the groups were compared with a Mann-Whitney U test. No data were missing. Before the test, score had Mdn = 78.45 (IQR = 10.57, n = 30) for Tutored; and Mdn = 71.65 (IQR = 10.28, n = 30) for Untutored.
+
+The ranks of score were significantly higher for Tutored (Mdn = 78.45) than for Untutored (Mdn = 71.65), U = 220.50, p < .001, r = .44.
+
